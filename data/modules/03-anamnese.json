@@ -1,0 +1,245 @@
+{
+  "id": "anamnese",
+  "slug": "03-anamnese",
+  "title": "Patient History",
+  "germanTitle": "Anamnese",
+  "emoji": "📋",
+  "color": "#7C3AED",
+  "phase": 2,
+  "lessons": [
+    {
+      "id": "an-001",
+      "title": "Chief Complaint & Onset",
+      "scene": "Internal medicine outpatient clinic, Wednesday morning. Frau Hofer, 58, a hotel manager from Munich, arrives with a referral from her GP. She looks slightly anxious. You need to take a thorough history starting with when her symptoms began.",
+      "steps": [
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Guten Morgen, Frau Hofer. Was führt Sie heute zu mir?",
+          "pronunciation": "GOO-ten MOR-gen, frow HOH-fer. vas fuert zee HOY-teh tsoo meer",
+          "english": "Good morning, Mrs Hofer. What brings you to me today?"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "Frau Hofer",
+          "speakerEmoji": "👩‍💼",
+          "german": "Ich habe seit einigen Wochen Müdigkeit und... ich kann nachts nicht schlafen. Und manchmal Herzrasen.",
+          "pronunciation": "ikh HAH-beh zayt EYE-nee-gen VOH-khen MUE-dikh-kite oont... ikh kan nakhts nikht SHLAH-fen. oont MAHN-kh-mahl HAIRTS-rah-zen",
+          "english": "I have had fatigue for several weeks and... I cannot sleep at night. And sometimes heart palpitations."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ask when these symptoms first started and how they developed over time",
+          "choices": [
+            {
+              "german": "Seit wann genau haben Sie diese Beschwerden? Haben sie sich mit der Zeit verändert?",
+              "pronunciation": "zayt van geh-NOW HAH-ben zee DEE-zeh beh-SHVAIR-den? HAH-ben zee zikh mit dair tsayt fer-EN-dert",
+              "english": "Since when exactly have you had these symptoms? Have they changed over time?",
+              "correct": true
+            },
+            {
+              "german": "Haben Sie Schilddrüsenprobleme in der Familie?",
+              "pronunciation": "HAH-ben zee SHILT-drU-zen-pro-BLAY-meh in dair fah-MEE-lee-eh",
+              "english": "Do you have thyroid problems in the family?",
+              "correct": false,
+              "hint": "Good clinical thinking, but it's too early — establish the timeline of symptoms first before jumping to aetiology or family history."
+            },
+            {
+              "german": "Schlafen Sie mit offenem Fenster?",
+              "pronunciation": "SHLAH-fen zee mit OF-en-em FEN-ster",
+              "english": "Do you sleep with the window open?",
+              "correct": false,
+              "hint": "Completely off-track. The priority is to establish the onset and progression of the symptoms the patient has mentioned."
+            }
+          ],
+          "correctReaction": {
+            "speaker": "Frau Hofer",
+            "speakerEmoji": "👩‍💼",
+            "german": "Es hat vor etwa acht Wochen angefangen. Zuerst war es nur die Schlafprobleme, dann kam das Herzrasen dazu.",
+            "pronunciation": "es hat for ET-vah akht VOH-khen AN-geh-fan-gen. tsoo-AIRST var es noor dee SHLAHF-pro-BLAY-meh, dan kahm das HAIRTS-rah-zen dah-TSOO",
+            "english": "It started about eight weeks ago. First it was just the sleep problems, then the palpitations came on top of that."
+          },
+          "wrongReaction": {
+            "speaker": "Frau Hofer",
+            "speakerEmoji": "👩‍💼",
+            "german": "Ich... ich weiß nicht. Sollte ich das wissen?",
+            "pronunciation": "ikh... ikh vice nikht. ZOL-teh ikh das VIS-en",
+            "english": "I... I don't know. Should I know that?"
+          },
+          "vocab": [
+            { "german": "seit wann", "pronunciation": "zayt van", "english": "since when" },
+            { "german": "die Beschwerden", "pronunciation": "dee beh-SHVAIR-den", "english": "the symptoms / complaints" },
+            { "german": "sich verändern", "pronunciation": "zikh fer-EN-dern", "english": "to change (over time)" },
+            { "german": "das Herzrasen", "pronunciation": "das HAIRTS-rah-zen", "english": "palpitations (literally: heart racing)" }
+          ],
+          "grammarTip": "The word 'Beschwerden' (complaints/symptoms) is always plural in German, even when referring to one symptom. Use it over 'Symptome' in conversation with patients — it sounds less clinical and more empathetic. 'Seit wann' (since when) takes the present tense in German: 'Ich habe Schmerzen seit drei Tagen' NOT the past tense as in English."
+        },
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Verstehe. Und haben die Beschwerden sich seitdem verschlechtert, verbessert, oder sind sie gleich geblieben?",
+          "pronunciation": "fer-SHTAY-eh. oont HAH-ben dee beh-SHVAIR-den zikh zayt-DEM fer-SHLEKHM-tert, fer-BES-ert, oh-dair zind zee glykh geh-BLEE-ben",
+          "english": "I see. And have the symptoms got worse, improved, or stayed the same since then?"
+        }
+      ]
+    },
+    {
+      "id": "an-002",
+      "title": "Medical History & Allergies",
+      "scene": "Frau Hofer continues her consultation. After exploring the current complaint, you now need to take a systematic past medical history and allergy history. This section is tested in detail in the Fachsprachprüfung.",
+      "steps": [
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Gut. Jetzt möchte ich ein bisschen mehr über Ihre Krankengeschichte erfahren. Haben Sie Vorerkrankungen?",
+          "pronunciation": "goot. yetst MERSH-teh ikh ayn BIS-khen mayr UE-ber EE-reh KRAN-ken-geh-shikh-teh er-FAH-ren. HAH-ben zee FOR-air-kran-koong-en",
+          "english": "Good. Now I would like to find out a little more about your medical history. Do you have any pre-existing conditions?"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "Frau Hofer",
+          "speakerEmoji": "👩‍💼",
+          "german": "Ja, ich habe einen Bluthochdruck. Den behandle ich seit fünf Jahren.",
+          "pronunciation": "yah, ikh HAH-beh EYE-nen BLOOT-hohkh-drook. dayn beh-HAND-leh ikh zayt fuenf YAH-ren",
+          "english": "Yes, I have high blood pressure. I have been treating it for five years."
+        },
+        {
+          "type": "choice",
+          "prompt": "Transition to asking about allergies, especially to medications",
+          "choices": [
+            {
+              "german": "Sind Sie allergisch gegen Medikamente oder andere Stoffe? Hatte Sie schon einmal eine allergische Reaktion?",
+              "pronunciation": "zind zee ah-LAIR-gish GAY-gen meh-dee-kah-MEN-teh oh-dair AN-deh-reh SHTOF-feh? HAT-teh zee shon EYE-mahl EYE-neh ah-LAIR-gish-eh reh-ak-TSYOHN",
+              "english": "Are you allergic to medications or other substances? Have you ever had an allergic reaction?",
+              "correct": true
+            },
+            {
+              "german": "Nehmen Sie Betablocker?",
+              "pronunciation": "NAY-men zee BAY-tah-BLOK-er",
+              "english": "Do you take beta-blockers?",
+              "correct": false,
+              "hint": "Medication history is important but comes after the allergy history — you need to know about allergies before discussing medications to prescribe safely."
+            },
+            {
+              "german": "Haben Sie Diabetes?",
+              "pronunciation": "HAH-ben zee dee-ah-BAY-tes",
+              "english": "Do you have diabetes?",
+              "correct": false,
+              "hint": "You can expand the past medical history later, but the allergy question is a patient safety priority — especially before any new medications or procedures."
+            }
+          ],
+          "correctReaction": {
+            "speaker": "Frau Hofer",
+            "speakerEmoji": "👩‍💼",
+            "german": "Ja! Ich bin allergisch gegen Penicillin. Ich bekomme dann einen Ausschlag.",
+            "pronunciation": "yah! ikh bin ah-LAIR-gish GAY-gen peh-nee-tsil-EEN. ikh beh-KOM-eh dan EYE-nen OWS-shlahk",
+            "english": "Yes! I am allergic to penicillin. I get a rash."
+          },
+          "wrongReaction": {
+            "speaker": "Frau Hofer",
+            "speakerEmoji": "👩‍💼",
+            "german": "Ich nehme Ramipril... wollten Sie das wissen?",
+            "pronunciation": "ikh NAY-meh RAH-mee-preel... VOL-ten zee das VIS-en",
+            "english": "I take Ramipril... did you want to know that?"
+          },
+          "vocab": [
+            { "german": "die Vorerkrankung", "pronunciation": "dee FOR-air-kran-koong", "english": "pre-existing condition" },
+            { "german": "allergisch", "pronunciation": "ah-LAIR-gish", "english": "allergic", "cognate": "allergic" },
+            { "german": "der Ausschlag", "pronunciation": "dair OWS-shlahk", "english": "rash" },
+            { "german": "die Reaktion", "pronunciation": "dee reh-ak-TSYOHN", "english": "reaction", "cognate": "reaction" }
+          ],
+          "grammarTip": "'Penicillin' is spelled identically in German and English but pronounced differently: 'peh-nee-tsil-EEN'. In the Fachsprachprüfung, always document allergies in the format: 'Allergie gegen Penicillin — Reaktion: Exanthem.' The allergy must be entered in red in the hospital system (Krankenhausinformationssystem, KIS)."
+        },
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Wichtig, das werde ich notieren. Penicillin-Allergie mit Ausschlag. War das nur ein Hautausschlag, oder hatten Sie auch Atemnot oder Schwellungen?",
+          "pronunciation": "VIKH-tikh, das VAIRdeh ikh no-TEE-ren. peh-nee-tsil-EEN ah-LAIR-gee mit OWS-shlahk. var das noor ayn HOWT-ows-shlahk, oh-dair HAT-ten zee owkh AHT-em-note oh-dair SHVEL-oong-en",
+          "english": "Important, I will note that. Penicillin allergy with rash. Was that only a skin rash, or did you also have shortness of breath or swelling?"
+        }
+      ]
+    },
+    {
+      "id": "an-003",
+      "title": "Family & Social History",
+      "scene": "Wrapping up Frau Hofer's anamnesis, you now need the family history (Familienanamnese) and social history (Sozialanamnese). These are mandatory sections in the Fachsprachprüfung and are often forgotten by candidates under pressure.",
+      "steps": [
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Ich möchte noch ein paar Fragen zu Ihrer Familie und Ihrem Alltag stellen. Gibt es in Ihrer Familie Erkrankungen, die häufig vorkommen?",
+          "pronunciation": "ikh MERSH-teh nokh ayn par FRAH-gen tsoo EE-rer fah-MEE-lee-eh oont EE-rem AL-tahk SHTEL-en. gibt es in EE-rer fah-MEE-lee-eh air-KRAN-koong-en, dee HOY-fik FOR-kom-en",
+          "english": "I would like to ask a few more questions about your family and your daily life. Are there illnesses that occur frequently in your family?"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "Frau Hofer",
+          "speakerEmoji": "👩‍💼",
+          "german": "Mein Vater hatte einen Herzinfarkt mit 62. Meine Mutter hat Diabetes.",
+          "pronunciation": "myne FAH-ter HAT-teh EYE-nen HAIRTS-in-farkt mit tsvay-oont-ZEKH-tzig. MY-neh MOO-ter hat dee-ah-BAY-tes",
+          "english": "My father had a heart attack at 62. My mother has diabetes."
+        },
+        {
+          "type": "choice",
+          "prompt": "Transition to lifestyle questions — ask about smoking as part of the social history",
+          "choices": [
+            {
+              "german": "Danke. Jetzt noch zur Lebensführung: Rauchen Sie, oder haben Sie früher geraucht?",
+              "pronunciation": "DAHN-keh. yetst nokh tsoor LAY-bens-fue-roong: ROW-khen zee, oh-dair HAH-ben zee FRU-er geh-ROWKHT",
+              "english": "Thank you. Now regarding your lifestyle: Do you smoke, or have you smoked in the past?",
+              "correct": true
+            },
+            {
+              "german": "Ihr Vater hatte einen Herzinfarkt — das ist sehr schlimm.",
+              "pronunciation": "eer FAH-ter HAT-teh EYE-nen HAIRTS-in-farkt — das ist zair shlim",
+              "english": "Your father had a heart attack — that is very bad.",
+              "correct": false,
+              "hint": "While empathy matters, lingering too long here loses clinical momentum. Briefly acknowledge and then move to lifestyle risk factors, which are equally important."
+            },
+            {
+              "german": "Trinken Sie Alkohol?",
+              "pronunciation": "TRIN-ken zee AL-koh-hol",
+              "english": "Do you drink alcohol?",
+              "correct": false,
+              "hint": "Alcohol is part of the social history, but asking about smoking first is standard in German clinical practice — it is the most significant cardiovascular risk factor to explore next."
+            }
+          ],
+          "correctReaction": {
+            "speaker": "Frau Hofer",
+            "speakerEmoji": "👩‍💼",
+            "german": "Ich habe früher geraucht — etwa zehn Jahre lang. Seit acht Jahren bin ich Nichtraucherin.",
+            "pronunciation": "ikh HAH-beh FRU-er geh-ROWKHT — ET-vah tsayn YAH-reh lahng. zayt akht YAH-ren bin ikh NIKHT-row-kheh-rin",
+            "english": "I used to smoke — for about ten years. I have been a non-smoker for eight years."
+          },
+          "wrongReaction": {
+            "speaker": "Frau Hofer",
+            "speakerEmoji": "👩‍💼",
+            "german": "Das... war eigentlich nicht so schlimm für ihn. Er ist danach noch lange gelebt.",
+            "pronunciation": "das... var EYE-gent-likh nikht zo shlim fuer een. air ist dah-NAHKH nokh LAN-geh geh-LAYBT",
+            "english": "It... was actually not so bad for him. He lived for a long time after that."
+          },
+          "vocab": [
+            { "german": "die Lebensführung", "pronunciation": "dee LAY-bens-fue-roong", "english": "lifestyle / way of life" },
+            { "german": "rauchen", "pronunciation": "ROW-khen", "english": "to smoke" },
+            { "german": "der Nichtraucher / die Nichtraucherin", "pronunciation": "dair NIKHT-row-kher / dee NIKHT-row-kheh-rin", "english": "non-smoker (male/female)" },
+            { "german": "der Herzinfarkt", "pronunciation": "dair HAIRTS-in-farkt", "english": "heart attack", "cognate": "infarction" }
+          ],
+          "grammarTip": "The Sozialanamnese (social history) covers: Beruf (occupation), Familienstand (marital status), Wohnsituation (living situation), Nikotin (tobacco), Alkohol, Drogen (drugs), and Sport (exercise). In the Fachsprachprüfung, examiners award marks for systematically covering all six areas — use a mental checklist."
+        },
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Sehr gut, dass Sie aufgehört haben. Und Alkohol — trinken Sie regelmäßig?",
+          "pronunciation": "zair goot, das zee OWF-geh-hert HAH-ben. oont AL-koh-hol — TRIN-ken zee REG-el-meh-sig",
+          "english": "Very good that you quit. And alcohol — do you drink regularly?"
+        }
+      ]
+    }
+  ]
+}

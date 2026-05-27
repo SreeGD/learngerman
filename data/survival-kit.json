@@ -1,0 +1,404 @@
+{
+  "phrases": [
+    {
+      "id": "sk-001",
+      "german": "Guten Morgen",
+      "pronunciation": "GOO-ten MOR-gen",
+      "english": "Good morning",
+      "category": "greetings",
+      "tip": "Use before noon. After noon switch to 'Guten Tag'. In a hospital ward, always greet patients by name when entering."
+    },
+    {
+      "id": "sk-002",
+      "german": "Guten Tag",
+      "pronunciation": "GOO-ten tahk",
+      "english": "Good day / Hello",
+      "category": "greetings",
+      "tip": "The standard professional greeting in a clinic or hospital — safe to use from noon until evening."
+    },
+    {
+      "id": "sk-003",
+      "german": "Guten Abend",
+      "pronunciation": "GOO-ten AH-bent",
+      "english": "Good evening",
+      "category": "greetings",
+      "tip": "Use after about 6 PM. Night-shift doctors still greet patients this way as they start rounds."
+    },
+    {
+      "id": "sk-004",
+      "german": "Auf Wiedersehen",
+      "pronunciation": "owf VEE-der-zay-en",
+      "english": "Goodbye",
+      "category": "greetings",
+      "tip": "The formal farewell. Literally 'until we see each other again'. Use when leaving a patient's room."
+    },
+    {
+      "id": "sk-005",
+      "german": "Ich bin Doktor Anvi",
+      "pronunciation": "ikh bin DOK-tor AHN-vee",
+      "english": "I am Dr. Anvi",
+      "category": "greetings",
+      "tip": "Always introduce yourself with your title in German medical settings. Female doctors use 'Frau Doktor' when addressed by others."
+    },
+    {
+      "id": "sk-006",
+      "german": "Wie geht es Ihnen?",
+      "pronunciation": "vee gayt es EE-nen",
+      "english": "How are you? (formal)",
+      "category": "greetings",
+      "tip": "Use 'Ihnen' (formal You) with patients — never 'dir' (informal you) unless the patient explicitly requests it."
+    },
+    {
+      "id": "sk-007",
+      "german": "Wie kann ich Ihnen helfen?",
+      "pronunciation": "vee kan ikh EE-nen HEL-fen",
+      "english": "How can I help you?",
+      "category": "greetings",
+      "tip": "A warm, open-ended opening line. Great for outpatient consultations where the patient sets the agenda."
+    },
+    {
+      "id": "sk-008",
+      "german": "Nehmen Sie bitte Platz",
+      "pronunciation": "NAY-men zee BIT-eh plats",
+      "english": "Please take a seat",
+      "category": "greetings",
+      "tip": "Always offer a seat before you begin the consultation. It sets a respectful, unhurried tone."
+    },
+    {
+      "id": "sk-009",
+      "german": "Einen Moment bitte",
+      "pronunciation": "EYE-nen moh-MENT BIT-eh",
+      "english": "One moment please",
+      "category": "greetings",
+      "tip": "Use when you need to check notes or call a colleague. Never leave without an explanation — patients notice."
+    },
+    {
+      "id": "sk-010",
+      "german": "Willkommen",
+      "pronunciation": "vil-KOM-en",
+      "english": "Welcome",
+      "category": "greetings",
+      "tip": "Use when a patient arrives for the first time, e.g. a new admission: 'Willkommen auf unserer Station.'"
+    },
+    {
+      "id": "sk-011",
+      "german": "eins",
+      "pronunciation": "ayns",
+      "english": "one (1)",
+      "category": "numbers",
+      "tip": "On the pain scale (NRS), 1 = almost no pain. Ask: 'Geben Sie mir eine Zahl von 1 bis 10.'"
+    },
+    {
+      "id": "sk-012",
+      "german": "zwei",
+      "pronunciation": "tsvay",
+      "english": "two (2)",
+      "category": "numbers",
+      "tip": "In medication dosing: 'zweimal täglich' = twice daily. Zwei is also used in phone numbers — say slowly."
+    },
+    {
+      "id": "sk-013",
+      "german": "drei",
+      "pronunciation": "dry",
+      "english": "three (3)",
+      "category": "numbers",
+      "tip": "'Dreimal täglich' = three times daily. Rhymes with the English word 'dry'."
+    },
+    {
+      "id": "sk-014",
+      "german": "vier",
+      "pronunciation": "feer",
+      "english": "four (4)",
+      "category": "numbers",
+      "tip": "A pain level of 4 is 'moderate' on the NRS. You might say: 'Eine 4 ist mäßiger Schmerz.'"
+    },
+    {
+      "id": "sk-015",
+      "german": "fünf",
+      "pronunciation": "fuenf",
+      "english": "five (5)",
+      "category": "numbers",
+      "tip": "The midpoint of the pain scale. The umlaut ü sounds like saying 'ee' with rounded lips."
+    },
+    {
+      "id": "sk-016",
+      "german": "sechs",
+      "pronunciation": "zeks",
+      "english": "six (6)",
+      "category": "numbers",
+      "tip": "Pain levels 6+ are generally considered 'strong pain' requiring active treatment in German hospitals."
+    },
+    {
+      "id": "sk-017",
+      "german": "sieben",
+      "pronunciation": "ZEE-ben",
+      "english": "seven (7)",
+      "category": "numbers",
+      "tip": "At 7, most pain protocols in Germany require analgesic escalation. Document this carefully."
+    },
+    {
+      "id": "sk-018",
+      "german": "acht",
+      "pronunciation": "ahkht",
+      "english": "eight (8)",
+      "category": "numbers",
+      "tip": "The 'ch' is a soft guttural — like the Scottish 'loch'. Practice this sound early!"
+    },
+    {
+      "id": "sk-019",
+      "german": "neun",
+      "pronunciation": "noyn",
+      "english": "nine (9)",
+      "category": "numbers",
+      "tip": "Pain of 9 is near-unbearable. Trigger immediate pain management and document time of assessment."
+    },
+    {
+      "id": "sk-020",
+      "german": "zehn",
+      "pronunciation": "tsayn",
+      "english": "ten (10)",
+      "category": "numbers",
+      "tip": "10 = worst imaginable pain. In the Fachsprachprüfung, demonstrate you can use the full NRS with patients."
+    },
+    {
+      "id": "sk-021",
+      "german": "Bitte",
+      "pronunciation": "BIT-eh",
+      "english": "Please",
+      "category": "polite",
+      "tip": "Doubles as 'You're welcome' and 'Pardon?'. 'Bitte?' with a rising tone means 'I didn't catch that.'"
+    },
+    {
+      "id": "sk-022",
+      "german": "Danke",
+      "pronunciation": "DAHN-keh",
+      "english": "Thank you",
+      "category": "polite",
+      "tip": "Thank patients for their cooperation after examinations: 'Danke für Ihre Geduld.'"
+    },
+    {
+      "id": "sk-023",
+      "german": "Danke schön",
+      "pronunciation": "DAHN-keh shern",
+      "english": "Thank you very much",
+      "category": "polite",
+      "tip": "Warmer than just 'Danke'. The ö sounds like 'ur' in 'burn' — a common umlaut in medical German."
+    },
+    {
+      "id": "sk-024",
+      "german": "Entschuldigung",
+      "pronunciation": "ent-SHOOL-dee-goong",
+      "english": "Excuse me / I'm sorry",
+      "category": "polite",
+      "tip": "Use when entering a room, interrupting, or if a procedure causes discomfort: 'Entschuldigung, das tut mir leid.'"
+    },
+    {
+      "id": "sk-025",
+      "german": "Kein Problem",
+      "pronunciation": "kyne pro-BLAYM",
+      "english": "No problem",
+      "category": "polite",
+      "tip": "Reassures anxious patients. 'Problem' is a cognate — same word in German and English!"
+    },
+    {
+      "id": "sk-026",
+      "german": "Ich verstehe",
+      "pronunciation": "ikh fer-SHTAY-eh",
+      "english": "I understand",
+      "category": "polite",
+      "tip": "Important in consultations to show active listening. Follow with a summary to confirm: 'Also, Sie haben...'"
+    },
+    {
+      "id": "sk-027",
+      "german": "Ich verstehe das nicht",
+      "pronunciation": "ikh fer-SHTAY-eh das nikht",
+      "english": "I don't understand that",
+      "category": "polite",
+      "tip": "Don't be afraid to say this! German patients appreciate honesty. Then ask them to repeat more slowly."
+    },
+    {
+      "id": "sk-028",
+      "german": "Könnten Sie das wiederholen?",
+      "pronunciation": "KERN-ten zee das VEE-der-hoh-len",
+      "english": "Could you repeat that?",
+      "category": "polite",
+      "tip": "Polite and formal. The Konjunktiv II form 'könnten' makes requests softer — key for the Fachsprachprüfung."
+    },
+    {
+      "id": "sk-029",
+      "german": "Sprechen Sie bitte langsamer",
+      "pronunciation": "SHPREH-khen zee BIT-eh LAHNG-zah-mer",
+      "english": "Please speak more slowly",
+      "category": "polite",
+      "tip": "Dialect is a real challenge in German hospitals. Don't hesitate to ask — patients understand."
+    },
+    {
+      "id": "sk-030",
+      "german": "Ja / Nein",
+      "pronunciation": "yah / nyne",
+      "english": "Yes / No",
+      "category": "polite",
+      "tip": "'Nein' sounds like 'nine' in English. In closed questions during anamnesis, guide patients with: 'Ja oder Nein?'"
+    },
+    {
+      "id": "sk-031",
+      "german": "Haben Sie Schmerzen?",
+      "pronunciation": "HAH-ben zee SHMAIR-tsen",
+      "english": "Are you in pain?",
+      "category": "emergency",
+      "tip": "The first question in any acute assessment. 'Schmerzen' is always plural in German even for a single pain."
+    },
+    {
+      "id": "sk-032",
+      "german": "Wo tut es weh?",
+      "pronunciation": "voh toot es vay",
+      "english": "Where does it hurt?",
+      "category": "emergency",
+      "tip": "Simple and universally understood. Children also use this phrase — perfect for patients with limited German."
+    },
+    {
+      "id": "sk-033",
+      "german": "Wie stark sind die Schmerzen?",
+      "pronunciation": "vee shtark zind dee SHMAIR-tsen",
+      "english": "How severe is the pain?",
+      "category": "emergency",
+      "tip": "Follow up with: 'Auf einer Skala von 1 bis 10' to get an NRS score — mandatory in German hospital documentation."
+    },
+    {
+      "id": "sk-034",
+      "german": "Rufen Sie einen Arzt!",
+      "pronunciation": "ROO-fen zee EYE-nen artst",
+      "english": "Call a doctor!",
+      "category": "emergency",
+      "tip": "Use when instructing nursing staff or bystanders. The imperative 'Rufen Sie' is formal — correct in a hospital setting."
+    },
+    {
+      "id": "sk-035",
+      "german": "Es ist ein Notfall",
+      "pronunciation": "es ist ayn NOT-fal",
+      "english": "It is an emergency",
+      "category": "emergency",
+      "tip": "'Notfall' = emergency (not-fall, literally 'emergency case'). 'Notaufnahme' = emergency department."
+    },
+    {
+      "id": "sk-036",
+      "german": "Sind Sie allergisch gegen...?",
+      "pronunciation": "zind zee ah-LAIR-gish GAY-gen",
+      "english": "Are you allergic to...?",
+      "category": "emergency",
+      "tip": "'Allergisch' is a cognate! Always ask before prescribing. Document as: 'Patient ist allergisch gegen Penicillin.'"
+    },
+    {
+      "id": "sk-037",
+      "german": "Atmen Sie!",
+      "pronunciation": "AHT-men zee",
+      "english": "Breathe!",
+      "category": "emergency",
+      "tip": "Imperative command. For instructions: 'Tief einatmen' (breathe in deeply), 'Ausatmen' (breathe out)."
+    },
+    {
+      "id": "sk-038",
+      "german": "Bleiben Sie ruhig",
+      "pronunciation": "BLY-ben zee ROO-ig",
+      "english": "Stay calm",
+      "category": "emergency",
+      "tip": "Essential for anxious or panicking patients. Say it slowly and calmly — your tone matters as much as the words."
+    },
+    {
+      "id": "sk-039",
+      "german": "Seit wann haben Sie diese Beschwerden?",
+      "pronunciation": "zayt van HAH-ben zee DEE-zeh beh-SHVAIR-den",
+      "english": "Since when have you had these symptoms?",
+      "category": "emergency",
+      "tip": "'Beschwerden' = complaints/symptoms (the word patients use). 'Symptome' exists too but sounds more clinical."
+    },
+    {
+      "id": "sk-040",
+      "german": "Ich gebe Ihnen etwas gegen die Schmerzen",
+      "pronunciation": "ikh GAY-beh EE-nen ET-vas GAY-gen dee SHMAIR-tsen",
+      "english": "I will give you something for the pain",
+      "category": "emergency",
+      "tip": "Reassuring phrase after diagnosis. Patients rate their pain experience better when told relief is coming."
+    },
+    {
+      "id": "sk-041",
+      "german": "der Kopf",
+      "pronunciation": "dair kopf",
+      "english": "head",
+      "category": "body",
+      "tip": "Article: der (masculine). 'Kopfschmerzen' = headache. Ask: 'Haben Sie Kopfschmerzen?'"
+    },
+    {
+      "id": "sk-042",
+      "german": "die Brust",
+      "pronunciation": "dee broost",
+      "english": "chest",
+      "category": "body",
+      "tip": "Article: die (feminine). 'Brustschmerzen' = chest pain — a red-flag symptom always requiring urgent workup."
+    },
+    {
+      "id": "sk-043",
+      "german": "der Bauch",
+      "pronunciation": "dair bowkh",
+      "english": "abdomen / belly",
+      "category": "body",
+      "tip": "Article: der. Patients often say 'Bauch' rather than the clinical 'Abdomen'. Both are acceptable."
+    },
+    {
+      "id": "sk-044",
+      "german": "der Rücken",
+      "pronunciation": "dair RU-ken",
+      "english": "back",
+      "category": "body",
+      "tip": "Article: der. 'Rückenschmerzen' (back pain) is one of the most common presenting complaints in Germany."
+    },
+    {
+      "id": "sk-045",
+      "german": "der Arm",
+      "pronunciation": "dair arm",
+      "english": "arm",
+      "category": "body",
+      "tip": "Article: der. Near-cognate — same spelling as English! Plural: 'die Arme'. Left: 'linker Arm'; right: 'rechter Arm'."
+    },
+    {
+      "id": "sk-046",
+      "german": "das Bein",
+      "pronunciation": "das byne",
+      "english": "leg",
+      "category": "body",
+      "tip": "Article: das (neuter). Don't confuse with 'Bein' meaning 'bone' in some compound words. Plural: 'die Beine'."
+    },
+    {
+      "id": "sk-047",
+      "german": "das Herz",
+      "pronunciation": "das hairts",
+      "english": "heart",
+      "category": "body",
+      "tip": "Article: das. Related cognate: 'Herzinfarkt' = heart attack (Infarkt ≈ infarction). 'Herzrasen' = palpitations."
+    },
+    {
+      "id": "sk-048",
+      "german": "die Lunge",
+      "pronunciation": "dee LOONG-eh",
+      "english": "lung",
+      "category": "body",
+      "tip": "Article: die. 'Lungenentzündung' = pneumonia (literally 'lung inflammation'). A key word for the Fachsprachprüfung."
+    },
+    {
+      "id": "sk-049",
+      "german": "der Hals",
+      "pronunciation": "dair hals",
+      "english": "throat / neck",
+      "category": "body",
+      "tip": "Article: der. 'Hals' covers both throat and neck — patients use it for both. 'Halsschmerzen' = sore throat."
+    },
+    {
+      "id": "sk-050",
+      "german": "das Knie",
+      "pronunciation": "das k-NEE",
+      "english": "knee",
+      "category": "body",
+      "tip": "Article: das. The 'k' is pronounced — unlike English 'knee'. Plural: 'die Knie'. A common orthopaedic complaint."
+    }
+  ]
+}

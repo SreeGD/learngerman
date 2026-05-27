@@ -1,0 +1,245 @@
+{
+  "id": "medications",
+  "slug": "04-medications",
+  "title": "Medications",
+  "germanTitle": "Medikamente",
+  "emoji": "💊",
+  "color": "#059669",
+  "phase": 2,
+  "lessons": [
+    {
+      "id": "med-001",
+      "title": "Current Medications",
+      "scene": "Pre-operative assessment clinic. Herr Braun, 71, a retired engineer, is scheduled for an elective hip replacement tomorrow. You must complete a thorough medication review before he goes to theatre. He has brought a crumpled list from his GP.",
+      "steps": [
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Guten Tag, Herr Braun. Vor der Operation morgen muss ich wissen, welche Medikamente Sie einnehmen. Nehmen Sie regelmäßig Medikamente?",
+          "pronunciation": "GOO-ten tahk, hair brown. for dair oh-peh-rah-TSYOHN MOR-gen moos ikh VIS-en, VEL-kheh meh-dee-kah-MEN-teh zee EYN-nay-men. NAY-men zee REG-el-meh-sig meh-dee-kah-MEN-teh",
+          "english": "Good day, Mr Braun. Before the operation tomorrow I need to know which medications you take. Do you take medications regularly?"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "Herr Braun",
+          "speakerEmoji": "👴",
+          "german": "Ja, hier ist mein Medikamentenplan vom Hausarzt. Ich nehme Metoprolol, Ramipril, und... das Blutverdünnungsmittel — Marcumar.",
+          "pronunciation": "yah, heer ist myne meh-dee-kah-MEN-ten-plan fom HOWS-artst. ikh NAY-meh me-to-PRO-lol, rah-MEE-preel, oont... das BLOOT-fer-dUN-oongs-mit-el — MAR-koo-mar",
+          "english": "Yes, here is my medication plan from my GP. I take Metoprolol, Ramipril, and... the blood thinner — Marcumar."
+        },
+        {
+          "type": "choice",
+          "prompt": "Marcumar (warfarin) is mentioned. What is the most urgent follow-up question before surgery tomorrow?",
+          "choices": [
+            {
+              "german": "Das Marcumar ist wichtig — wurde das vor der Operation abgesetzt? Wissen Sie, was Ihr letzter INR-Wert war?",
+              "pronunciation": "das MAR-koo-mar ist VIKH-tikh — VOOR-deh das for dair oh-peh-rah-TSYOHN AP-geh-zetst? VIS-en zee, vas eer LETS-ter EEN-er-air-vert var",
+              "english": "The Marcumar is important — has it been stopped before the operation? Do you know what your last INR value was?",
+              "correct": true
+            },
+            {
+              "german": "Nehmen Sie auch Vitamine?",
+              "pronunciation": "NAY-men zee owkh vee-tah-MEE-neh",
+              "english": "Do you also take vitamins?",
+              "correct": false,
+              "hint": "Vitamins matter but are not the urgent priority here — Marcumar (a vitamin K antagonist) must be managed before surgery to prevent dangerous bleeding."
+            },
+            {
+              "german": "Wie lange nehmen Sie das Marcumar schon?",
+              "pronunciation": "vee LAN-geh NAY-men zee das MAR-koo-mar shon",
+              "english": "How long have you been taking the Marcumar?",
+              "correct": false,
+              "hint": "Duration of therapy is useful background, but the immediate pre-operative concern is whether anticoagulation has been bridged or stopped — ask about that first."
+            }
+          ],
+          "correctReaction": {
+            "speaker": "Herr Braun",
+            "speakerEmoji": "👴",
+            "german": "Ich habe es vor drei Tagen abgesetzt, wie mein Hausarzt gesagt hat. Aber den INR-Wert kenne ich nicht.",
+            "pronunciation": "ikh HAH-beh es for dry TAH-gen AP-geh-zetst, vee myne HOWS-artst geh-ZAHKT hat. AH-ber dayn EEN-er-air-vert KEN-eh ikh nikht",
+            "english": "I stopped it three days ago, as my GP told me. But I don't know the INR value."
+          },
+          "wrongReaction": {
+            "speaker": "Herr Braun",
+            "speakerEmoji": "👴",
+            "german": "Hmm. Ich nehme es eigentlich noch... ist das ein Problem?",
+            "pronunciation": "hm. ikh NAY-meh es EYE-gent-likh nokh... ist das ayn pro-BLAYM",
+            "english": "Hmm. I'm actually still taking it... is that a problem?"
+          },
+          "vocab": [
+            { "german": "das Medikament", "pronunciation": "das meh-dee-kah-MENT", "english": "medication", "cognate": "medicament" },
+            { "german": "das Blutverdünnungsmittel", "pronunciation": "das BLOOT-fer-dUN-oongs-mit-el", "english": "blood thinner / anticoagulant" },
+            { "german": "absetzen", "pronunciation": "AP-zet-sen", "english": "to stop taking / to discontinue (a medication)" },
+            { "german": "der Wert", "pronunciation": "dair vairt", "english": "the value / level (in lab results)" }
+          ],
+          "grammarTip": "In German, medications are 'eingenommen' (taken in) using the separable verb 'einnehmen': 'Ich nehme das Medikament ein.' Prefixed verbs like this are extremely common in medical German — other examples: 'absetzen' (stop), 'aufhören' (cease), 'verschreiben' (prescribe). In documentation you write 'Dauermedikation' for regular medications."
+        },
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Gut. Ich werde heute Abend noch Ihren INR-Wert kontrollieren. Wenn er über 1,5 liegt, müssen wir die Operation verschieben. Ich sage Ihnen Bescheid.",
+          "pronunciation": "goot. ikh VAIRdeh HOY-teh AH-bent nokh EE-ren EEN-er-air-vert kon-tro-LEE-ren. ven air UE-ber ayns komma fuenf leekt, MUE-sen veer dee oh-peh-rah-TSYOHN fer-SHEE-ben. ikh ZAH-geh EE-nen beh-SHYT",
+          "english": "Good. I will check your INR value this evening. If it is above 1.5, we will need to postpone the operation. I will let you know."
+        }
+      ]
+    },
+    {
+      "id": "med-002",
+      "title": "Dosage Instructions",
+      "scene": "You are discharging Frau Klein, 54, a graphic designer, after treating her community-acquired pneumonia. She will continue antibiotics at home. You need to explain the dosing clearly — she is slightly hard of hearing and asks you to speak slowly.",
+      "steps": [
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Frau Klein, ich erkläre Ihnen jetzt die Medikamente für zu Hause. Sprechen Sie bitte langsamer, wenn ich zu schnell bin.",
+          "pronunciation": "frow klyne, ikh air-KLAIR-eh EE-nen yetst dee meh-dee-kah-MEN-teh fuer tsoo HOW-zeh. SHPREH-khen zee BIT-eh LAHNG-zah-mer, ven ikh tsoo shnel bin",
+          "english": "Mrs Klein, I will now explain the medications for home. Please tell me if I speak too quickly."
+        },
+        {
+          "type": "dialogue",
+          "speaker": "Frau Klein",
+          "speakerEmoji": "🎨",
+          "german": "Danke, das ist nett. Ich schreibe gerne mit.",
+          "pronunciation": "DAHN-keh, das ist net. ikh SHRY-beh GAIR-neh mit",
+          "english": "Thank you, that is kind. I am happy to write it down."
+        },
+        {
+          "type": "choice",
+          "prompt": "Explain the antibiotic dosing correctly: 500mg Amoxicillin, three times daily with food, for 7 days",
+          "choices": [
+            {
+              "german": "Nehmen Sie diese Tablette — Amoxicillin 500 Milligramm — dreimal täglich zu den Mahlzeiten. Die Behandlung dauert sieben Tage.",
+              "pronunciation": "NAY-men zee DEE-zeh tab-LET-teh — ah-mok-see-TSIL-in fuenf-hoond-ert MIL-ee-gram — DRY-mahl TEK-likh tsoo dayn MAL-tsy-ten. dee beh-HAND-loong DOW-ert ZEE-ben TAH-geh",
+              "english": "Take this tablet — Amoxicillin 500 milligrams — three times daily with meals. The treatment lasts seven days.",
+              "correct": true
+            },
+            {
+              "german": "Amoxicillin — zweimal am Tag, egal wann.",
+              "pronunciation": "ah-mok-see-TSIL-in — TSVAY-mahl am tahk, EH-gahl van",
+              "english": "Amoxicillin — twice a day, whenever.",
+              "correct": false,
+              "hint": "Wrong frequency and missing the food instruction. Amoxicillin three times daily with food reduces GI side effects — correct dosing prevents treatment failure."
+            },
+            {
+              "german": "Sie bekommen Antibiotika. Lesen Sie die Packungsbeilage.",
+              "pronunciation": "zee beh-KOM-en an-tee-bee-OH-tee-kah. LAY-zen zee dee PAK-oongs-BY-lah-geh",
+              "english": "You are getting antibiotics. Read the package insert.",
+              "correct": false,
+              "hint": "Referring a patient with hearing difficulties to a package insert without verbal explanation is inadequate — always explain verbally and offer written instructions too."
+            }
+          ],
+          "correctReaction": {
+            "speaker": "Frau Klein",
+            "speakerEmoji": "🎨",
+            "german": "Also dreimal am Tag, beim Essen, sieben Tage lang. Verstanden. Und wenn ich Durchfall bekomme?",
+            "pronunciation": "AL-zo DRY-mahl am tahk, baym ES-en, ZEE-ben TAH-geh lahng. fer-SHTAN-den. oont ven ikh DOORKH-fal beh-KOM-eh",
+            "english": "So three times a day, with food, for seven days. Understood. And if I get diarrhoea?"
+          },
+          "wrongReaction": {
+            "speaker": "Frau Klein",
+            "speakerEmoji": "🎨",
+            "german": "Zweimal? Ich dachte, bei Lungenentzündung braucht man mehr...",
+            "pronunciation": "TSVAY-mahl? ikh DAKH-teh, by LOONG-en-ent-tsUN-doong browkht man mayr",
+            "english": "Twice? I thought you need more for pneumonia..."
+          },
+          "vocab": [
+            { "german": "die Tablette", "pronunciation": "dee tab-LET-teh", "english": "the tablet", "cognate": "tablet" },
+            { "german": "dreimal täglich", "pronunciation": "DRY-mahl TEK-likh", "english": "three times daily" },
+            { "german": "die Mahlzeit", "pronunciation": "dee MAL-tsyt", "english": "the meal / mealtime" },
+            { "german": "die Behandlung", "pronunciation": "dee beh-HAND-loong", "english": "the treatment" }
+          ],
+          "grammarTip": "German dosing expressions follow a fixed pattern: [frequency] + [timing]. Common combos: 'einmal täglich morgens' (once daily in the morning), 'zweimal täglich nach dem Essen' (twice daily after meals), 'alle 8 Stunden' (every 8 hours). In the Fachsprachprüfung, you may be asked to counsel a patient on discharge medication — practise this formula."
+        },
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Wenn Sie Durchfall oder Bauchschmerzen bekommen, rufen Sie uns an. Das kann manchmal vorkommen, aber hören Sie nicht einfach auf, die Antibiotika zu nehmen.",
+          "pronunciation": "ven zee DOORKH-fal oh-dair BOWKH-shmair-tsen beh-KOM-en, ROO-fen zee oons an. das kan MAHN-kh-mahl FOR-kom-en, AH-ber HER-en zee nikht EYN-fakht owf, dee an-tee-bee-OH-tee-kah tsoo NAY-men",
+          "english": "If you get diarrhoea or abdominal pain, call us. That can happen sometimes, but do not simply stop taking the antibiotics."
+        }
+      ]
+    },
+    {
+      "id": "med-003",
+      "title": "Allergy Check",
+      "scene": "You are in the emergency department. Herr Kovacs, 39, a software developer, has been brought in with a suspected severe bacterial infection and needs IV antibiotics urgently. Before you can prescribe, you must confirm his allergy status — his previous records are unavailable.",
+      "steps": [
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Herr Kovacs, wir müssen schnell handeln. Bevor ich Ihnen Antibiotika geben kann, muss ich fragen: Haben Sie eine bekannte Allergie gegen Penicillin oder andere Antibiotika?",
+          "pronunciation": "hair KOH-vach, veer MUE-sen shnel HAN-deln. beh-VOR ikh EE-nen an-tee-bee-OH-tee-kah GAY-ben kan, moos ikh FRAH-gen: HAH-ben zee EYE-neh beh-KAN-teh ah-LAIR-gee GAY-gen peh-nee-tsil-EEN oh-dair AN-deh-reh an-tee-bee-OH-tee-kah",
+          "english": "Mr Kovacs, we need to act quickly. Before I can give you antibiotics, I must ask: do you have a known allergy to penicillin or other antibiotics?"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "Herr Kovacs",
+          "speakerEmoji": "💻",
+          "german": "Ich glaube... ich bin allergisch gegen Penicillin. Als Kind hatte ich eine Reaktion.",
+          "pronunciation": "ikh GLOW-beh... ikh bin ah-LAIR-gish GAY-gen peh-nee-tsil-EEN. als kint HAT-teh ikh EYE-neh reh-ak-TSYOHN",
+          "english": "I think... I am allergic to penicillin. As a child I had a reaction."
+        },
+        {
+          "type": "choice",
+          "prompt": "He reports a penicillin allergy as a child. What is your most important next question?",
+          "choices": [
+            {
+              "german": "Was genau ist passiert? Hatten Sie Hautausschlag, Atemnot, oder eine Schwellung im Gesicht?",
+              "pronunciation": "vas geh-NOW ist pas-SEERT? HAT-ten zee HOWT-ows-shlahk, AHT-em-note, oh-dair EYE-neh SHVEL-oong im geh-ZIKHT",
+              "english": "What exactly happened? Did you have a rash, shortness of breath, or swelling in the face?",
+              "correct": true
+            },
+            {
+              "german": "Okay, dann nehmen wir Metronidazol.",
+              "pronunciation": "OH-kay, dan NAY-men veer meh-troh-nee-dah-TSOL",
+              "english": "Okay, then we will take Metronidazole.",
+              "correct": false,
+              "hint": "Before switching antibiotics, you need to characterise the allergy — a childhood rash may be mild intolerance, not true allergy. The reaction type determines whether cephalosporins are safe (cross-reactivity risk)."
+            },
+            {
+              "german": "Sind Sie sicher, dass Sie allergisch sind?",
+              "pronunciation": "zind zee ZI-kher, das zee ah-LAIR-gish zind",
+              "english": "Are you sure you are allergic?",
+              "correct": false,
+              "hint": "This sounds dismissive and unhelpful. Instead ask what the reaction was — that gives clinical information to make a safe prescribing decision."
+            }
+          ],
+          "correctReaction": {
+            "speaker": "Herr Kovacs",
+            "speakerEmoji": "💻",
+            "german": "Nur ein Ausschlag, glaube ich. Keine Atemnot. Meine Mutter hat immer gesagt, ich darf kein Penicillin nehmen.",
+            "pronunciation": "noor ayn OWS-shlahk, GLOW-beh ikh. KY-neh AHT-em-note. MY-neh MOO-ter hat IM-er geh-ZAHKT, ikh darf kyne peh-nee-tsil-EEN NAY-men",
+            "english": "Just a rash, I think. No shortness of breath. My mother always said I must not take penicillin."
+          },
+          "wrongReaction": {
+            "speaker": "Herr Kovacs",
+            "speakerEmoji": "💻",
+            "german": "Ich weiß es nicht genau... warum fragen Sie das jetzt?",
+            "pronunciation": "ikh vice es nikht geh-NOW... VAH-room FRAH-gen zee das yetst",
+            "english": "I don't know exactly... why are you asking that now?"
+          },
+          "vocab": [
+            { "german": "bekannt", "pronunciation": "beh-KANT", "english": "known" },
+            { "german": "der Hautausschlag", "pronunciation": "dair HOWT-ows-shlahk", "english": "skin rash" },
+            { "german": "die Atemnot", "pronunciation": "dee AHT-em-note", "english": "shortness of breath / respiratory distress" },
+            { "german": "die Schwellung", "pronunciation": "dee SHVEL-oong", "english": "swelling" }
+          ],
+          "grammarTip": "Characterising an allergic reaction in German requires three key questions: 1) 'Was war die Reaktion?' (What was the reaction?), 2) 'Wie schnell trat sie auf?' (How quickly did it appear?), 3) 'Wurden Sie behandelt?' (Were you treated?). A localised rash without systemic features suggests low-grade intolerance — document as 'Penicillin-Unverträglichkeit' rather than confirmed allergy."
+        },
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Gut, ein Ausschlag ohne Atemnot deutet eher auf eine Unverträglichkeit hin. Ich gebe Ihnen trotzdem ein anderes Antibiotikum, damit wir sicher gehen. Ich verschreibe Ihnen Levofloxacin.",
+          "pronunciation": "goot, ayn OWS-shlahk OH-neh AHT-em-note DOY-tet EH-rer owf EYE-neh oon-fer-TRECK-likh-kyte hin. ikh GAY-beh EE-nen TROTZ-dem ayn AN-deh-res an-tee-bee-OH-tee-koom, dah-MIT veer ZI-kher GAY-en. ikh fer-SHRY-beh EE-nen lay-voh-FLOK-sah-tsin",
+          "english": "Good, a rash without breathing difficulty points more towards an intolerance. I will give you a different antibiotic to be safe. I am prescribing you Levofloxacin."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "id": "examination",
+  "slug": "05-examination",
+  "title": "Examination",
+  "germanTitle": "Untersuchung",
+  "emoji": "🔬",
+  "color": "#DC2626",
+  "phase": 3,
+  "lessons": [
+    {
+      "id": "ex-001",
+      "title": "Preparing the Patient",
+      "scene": "Gastroenterology ward, Room 12. Herr Neumann, 63, a retired police officer, has been admitted with suspected liver disease. He is sitting upright in bed, arms crossed, looking uncomfortable. You need to perform an abdominal examination and prepare him for it.",
+      "steps": [
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Herr Neumann, ich muss jetzt Ihren Bauch untersuchen. Das dauert nur ein paar Minuten. Ist das für Sie in Ordnung?",
+          "pronunciation": "hair NOY-man, ikh moos yetst EE-ren bowkh oon-ter-ZOO-khen. das DOW-ert noor ayn par mee-NOO-ten. ist das fuer zee in ORD-noong",
+          "english": "Mr Neumann, I need to examine your abdomen now. That will only take a few minutes. Is that alright with you?"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "Herr Neumann",
+          "speakerEmoji": "👮",
+          "german": "Ja, natürlich.",
+          "pronunciation": "yah, na-TEWR-likh",
+          "english": "Yes, of course."
+        },
+        {
+          "type": "choice",
+          "prompt": "Ask Herr Neumann to prepare for the abdominal examination",
+          "choices": [
+            {
+              "german": "Könnten Sie bitte das Oberteil ausziehen und sich dann flach auf den Rücken legen?",
+              "pronunciation": "KERN-ten zee BIT-eh das OH-ber-tyle OWS-tsee-en oont zikh dan flakh owf dayn RU-ken LAY-gen",
+              "english": "Could you please take off your top and then lie flat on your back?",
+              "correct": true
+            },
+            {
+              "german": "Ziehen Sie sich aus.",
+              "pronunciation": "TSEE-en zee zikh ows",
+              "english": "Take off your clothes.",
+              "correct": false,
+              "hint": "Too vague and abrupt — 'sich ausziehen' means to undress completely, which is unnecessary and alarming for an abdominal exam. Be specific about what to remove."
+            },
+            {
+              "german": "Ich schaue jetzt Ihren Bauch an.",
+              "pronunciation": "ikh SHOW-eh yetst EE-ren bowkh an",
+              "english": "I am now looking at your abdomen.",
+              "correct": false,
+              "hint": "You haven't actually prepared the patient — you need to ask him to remove his top and lie down before you can examine him properly."
+            }
+          ],
+          "correctReaction": {
+            "speaker": "Herr Neumann",
+            "speakerEmoji": "👮",
+            "german": "Natürlich. So?",
+            "pronunciation": "na-TEWR-likh. zo",
+            "english": "Of course. Like this?"
+          },
+          "wrongReaction": {
+            "speaker": "Herr Neumann",
+            "speakerEmoji": "👮",
+            "german": "Alles?! Das ist eine Bauchuntersuchung...",
+            "pronunciation": "AL-es?! das ist EYE-neh BOWKH-oon-ter-zoo-khoong",
+            "english": "Everything?! This is a stomach examination..."
+          },
+          "vocab": [
+            { "german": "das Oberteil", "pronunciation": "das OH-ber-tyle", "english": "the top / upper garment" },
+            { "german": "ausziehen", "pronunciation": "OWS-tsee-en", "english": "to take off (clothing)" },
+            { "german": "sich hinlegen", "pronunciation": "zikh HIN-lay-gen", "english": "to lie down" },
+            { "german": "flach", "pronunciation": "flakh", "english": "flat" }
+          ],
+          "grammarTip": "When giving instructions to patients, use 'könnten Sie bitte' (could you please) plus infinitive for polite requests, or the imperative 'Legen Sie sich bitte hin' for direct but still polite commands. The 'bitte' (please) is non-negotiable — without it instructions sound harsh. In German clinical culture, even urgent commands keep 'bitte'."
+        },
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Perfekt. Bitte lassen Sie die Arme locker neben dem Körper liegen. Sagen Sie mir sofort, wenn etwas unangenehm ist.",
+          "pronunciation": "per-FEKT. BIT-eh LAS-en zee dee AR-meh LOK-er NAY-ben daym KER-per LEE-gen. ZAH-gen zee meer zo-FORT, ven ET-vas oon-AN-geh-naym ist",
+          "english": "Perfect. Please let your arms rest loosely beside your body. Tell me immediately if anything is uncomfortable."
+        }
+      ]
+    },
+    {
+      "id": "ex-002",
+      "title": "Examination Instructions",
+      "scene": "You are examining Frau Engel, 47, an office administrator, in the pulmonology clinic. She has had a persistent cough for six weeks and you need to perform auscultation and check for pharyngeal signs. She is nervous and keeps holding her breath.",
+      "steps": [
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Frau Engel, ich höre jetzt Ihre Lunge ab. Ich brauche Ihre Hilfe dabei — können Sie tief durch den Mund ein- und ausatmen?",
+          "pronunciation": "frow ENG-el, ikh HER-eh yetst EE-reh LOONG-eh ap. ikh BROW-kheh EE-reh HIL-feh dah-BAY — KER-nen zee teef doorkh dayn moont EYN oont OWS-ah-men",
+          "english": "Mrs Engel, I am now listening to your lungs. I need your help with that — can you breathe deeply in and out through your mouth?"
+        },
+        {
+          "type": "choice",
+          "prompt": "During auscultation you hear diminished sounds on the left. You need her to breathe deeper — give her clear instructions",
+          "choices": [
+            {
+              "german": "Bitte atmen Sie noch tiefer ein... und langsam wieder aus. Sehr gut. Noch einmal.",
+              "pronunciation": "BIT-eh AHT-men zee nokh TEE-fer ayn... oont LAHNG-zahm VEE-der ows. zair goot. nokh EYN-mahl",
+              "english": "Please breathe in even more deeply... and slowly out again. Very good. Once more.",
+              "correct": true
+            },
+            {
+              "german": "Atmen Sie!",
+              "pronunciation": "AHT-men zee",
+              "english": "Breathe!",
+              "correct": false,
+              "hint": "Too abrupt as a standalone command without direction. Patients don't know if you mean 'deeper', 'slower', 'through the mouth' — be specific and reassuring."
+            },
+            {
+              "german": "Entspannen Sie sich bitte.",
+              "pronunciation": "ent-SPAN-en zee zikh BIT-eh",
+              "english": "Please relax.",
+              "correct": false,
+              "hint": "Relaxation is good but doesn't get you the deep breath you need for proper auscultation — you need to guide the breathing actively with specific instructions."
+            }
+          ],
+          "correctReaction": {
+            "speaker": "Frau Engel",
+            "speakerEmoji": "🧑‍💼",
+            "german": "Okay... [breathes deeply] So?",
+            "pronunciation": "OH-kay... zo",
+            "english": "Okay... Like that?"
+          },
+          "wrongReaction": {
+            "speaker": "Frau Engel",
+            "speakerEmoji": "🧑‍💼",
+            "german": "Ich atme doch... soll ich mehr atmen?",
+            "pronunciation": "ikh AHT-meh dokh... zol ikh mayr AHT-men",
+            "english": "I am breathing... should I breathe more?"
+          },
+          "vocab": [
+            { "german": "einatmen", "pronunciation": "EYN-aht-men", "english": "to breathe in / inhale" },
+            { "german": "ausatmen", "pronunciation": "OWS-aht-men", "english": "to breathe out / exhale" },
+            { "german": "tief", "pronunciation": "teef", "english": "deep / deeply" },
+            { "german": "noch einmal", "pronunciation": "nokh EYN-mahl", "english": "once more / again" }
+          ],
+          "grammarTip": "The separable verbs 'einatmen' and 'ausatmen' split in commands: 'Atmen Sie tief ein' (breathe in deeply) and 'Atmen Sie langsam aus' (breathe out slowly). These are among the most-used clinical command verbs. Also learn: 'Sagen Sie Aaah' (say Aaah), 'Husten Sie bitte' (please cough), 'Schlucken Sie' (swallow)."
+        },
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Gut. Jetzt möchte ich noch Ihren Hals anschauen. Öffnen Sie bitte den Mund weit und sagen Sie 'Aaah'.",
+          "pronunciation": "goot. yetst MERSH-teh ikh nokh EE-ren hals AN-show-en. ERF-nen zee BIT-eh dayn moont vyte oont ZAH-gen zee 'ah'",
+          "english": "Good. Now I would like to look at your throat as well. Please open your mouth wide and say 'Aaah'."
+        },
+        {
+          "type": "dialogue",
+          "speaker": "Frau Engel",
+          "speakerEmoji": "🧑‍💼",
+          "german": "Aaah.",
+          "pronunciation": "ah",
+          "english": "Aaah."
+        }
+      ]
+    },
+    {
+      "id": "ex-003",
+      "title": "Describing Findings",
+      "scene": "After examining Herr Neumann (from lesson ex-001), you found a palpable liver edge and mild abdominal tenderness. You now need to explain your findings to him in plain language — avoiding medical jargon. This skill is tested explicitly in the Fachsprachprüfung.",
+      "steps": [
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Herr Neumann, ich erkläre Ihnen jetzt, was ich bei der Untersuchung festgestellt habe.",
+          "pronunciation": "hair NOY-man, ikh air-KLAIR-eh EE-nen yetst, vas ikh by dair oon-ter-ZOO-khoong FEST-geh-shtelt HAH-beh",
+          "english": "Mr Neumann, I will now explain to you what I found during the examination."
+        },
+        {
+          "type": "choice",
+          "prompt": "How do you explain 'Hepatomegalie' (enlarged liver) to the patient in plain German?",
+          "choices": [
+            {
+              "german": "Ihre Leber ist etwas vergrößert. Das heißt, sie ist größer als normal. Das kann verschiedene Ursachen haben, und ich möchte das weiter untersuchen.",
+              "pronunciation": "EE-reh LAY-ber ist ET-vas fer-GRER-sert. das hyst, zee ist GRE-ser als nor-MAL. das kan fer-SHEE-deh-neh OOR-zah-khen HAH-ben, oont ikh MERSH-teh das VY-ter oon-ter-ZOO-khen",
+              "english": "Your liver is somewhat enlarged. That means it is bigger than normal. That can have various causes, and I would like to investigate this further.",
+              "correct": true
+            },
+            {
+              "german": "Ich habe eine Hepatomegalie festgestellt.",
+              "pronunciation": "ikh HAH-beh EYE-neh heh-pah-toh-meh-GAH-lee-eh FEST-geh-shtelt",
+              "english": "I have found a hepatomegaly.",
+              "correct": false,
+              "hint": "Using medical Latin/Greek without explanation is unhelpful and can frighten patients. In the Fachsprachprüfung, you are specifically assessed on your ability to translate clinical findings into plain language."
+            },
+            {
+              "german": "Die Leber macht mir ein bisschen Sorgen.",
+              "pronunciation": "dee LAY-ber makht meer ayn BIS-khen ZOR-gen",
+              "english": "The liver worries me a little.",
+              "correct": false,
+              "hint": "Too vague — the patient has a right to know what was actually found. Share the finding clearly first, then discuss next steps. Avoid vague concern without information."
+            }
+          ],
+          "correctReaction": {
+            "speaker": "Herr Neumann",
+            "speakerEmoji": "👮",
+            "german": "Die Leber ist zu groß? Das klingt nicht gut. Was könnte das sein?",
+            "pronunciation": "dee LAY-ber ist tsoo grohs? das klingt nikht goot. vas KERN-teh das zayn",
+            "english": "The liver is too big? That doesn't sound good. What could it be?"
+          },
+          "wrongReaction": {
+            "speaker": "Herr Neumann",
+            "speakerEmoji": "👮",
+            "german": "Hepato-was? Ich verstehe das nicht.",
+            "pronunciation": "heh-PAH-toh-vas? ikh fer-SHTAY-eh das nikht",
+            "english": "Hepato-what? I don't understand that."
+          },
+          "vocab": [
+            { "german": "die Leber", "pronunciation": "dee LAY-ber", "english": "the liver" },
+            { "german": "vergrößert", "pronunciation": "fer-GRER-sert", "english": "enlarged" },
+            { "german": "die Ursache", "pronunciation": "dee OOR-zah-kheh", "english": "the cause" },
+            { "german": "untersuchen", "pronunciation": "oon-ter-ZOO-khen", "english": "to investigate / examine", "cognate": "investigate" }
+          ],
+          "grammarTip": "The rule for the Fachsprachprüfung: explain every finding twice — once in medical terms (for documentation), once in patient-friendly language. Key translations: Hepatomegalie → 'vergrößerte Leber', Hypertonie → 'erhöhter Blutdruck', Tachykardie → 'schneller Herzschlag', Dyspnoe → 'Atemnot'. Examiners reward clear patient communication above all."
+        },
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Das ist eine gute Frage. Ich möchte heute noch Blut abnehmen und einen Ultraschall der Leber machen. Dann wissen wir mehr. Keine Sorge — wir gehen das Schritt für Schritt an.",
+          "pronunciation": "das ist EYE-neh GOO-teh FRAH-geh. ikh MERSH-teh HOY-teh nokh bloot AP-nay-men oont EYE-nen OOL-trah-shal dair LAY-ber MAH-khen. dan VIS-en veer mayr. KY-neh ZOR-geh — veer GAY-en das shrit fuer shrit an",
+          "english": "That is a good question. I would like to take blood today and do an ultrasound of the liver. Then we will know more. Don't worry — we will approach it step by step."
+        }
+      ]
+    }
+  ]
+}

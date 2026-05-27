@@ -1,0 +1,245 @@
+{
+  "id": "diagnosis",
+  "slug": "06-diagnosis",
+  "title": "Diagnosis & Discharge",
+  "germanTitle": "Diagnose & Entlassung",
+  "emoji": "📄",
+  "color": "#9333EA",
+  "phase": 3,
+  "lessons": [
+    {
+      "id": "dx-001",
+      "title": "Explaining a Diagnosis",
+      "scene": "Internal medicine ward. Frau Gruber, 72, a retired florist, has been in hospital for three days with fever, cough, and shortness of breath. Her chest X-ray and lab results are back. You have confirmed community-acquired pneumonia of the right lower lobe. You must now explain the diagnosis clearly and compassionately.",
+      "steps": [
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Frau Gruber, ich habe jetzt Ihre Röntgenbilder und Blutwerte angeschaut. Ich möchte mit Ihnen über das Ergebnis sprechen. Haben Sie einen Moment?",
+          "pronunciation": "frow GROO-ber, ikh HAH-beh yetst EE-reh RENT-gen-bil-der oont BLOOT-vair-teh AN-geh-showt. ikh MERSH-teh mit EE-nen UE-ber das er-GAYp-nis SHPREH-khen. HAH-ben zee EYE-nen moh-MENT",
+          "english": "Mrs Gruber, I have now looked at your X-ray images and blood values. I would like to speak with you about the result. Do you have a moment?"
+        },
+        {
+          "type": "choice",
+          "prompt": "Explain the diagnosis of pneumonia in plain language the patient can understand",
+          "choices": [
+            {
+              "german": "Ich glaube, Sie haben eine Lungenentzündung — das bedeutet, ein Teil Ihrer Lunge ist entzündet und infiziert. Das erklärt Ihren Husten, das Fieber und die Atemnot.",
+              "pronunciation": "ikh GLOW-beh, zee HAH-ben EYE-neh LOONG-en-ent-TSUEN-doong — das beh-DOY-tet, ayn tyle EE-rer LOONG-eh ist ent-TSUEN-det oont in-fee-TSEERT. das air-KLAIR-t EE-ren HOOS-ten, das FEE-ber oont dee AHT-em-note",
+              "english": "I believe you have pneumonia — that means a part of your lung is inflamed and infected. That explains your cough, the fever, and the shortness of breath.",
+              "correct": true
+            },
+            {
+              "german": "Auf dem Röntgenbild sieht man eine Infiltration im rechten Unterlappen.",
+              "pronunciation": "owf daym RENT-gen-bilt zeet man EYE-neh in-fil-trah-TSYOHN im REKH-ten OON-ter-lap-en",
+              "english": "On the X-ray you can see an infiltration in the right lower lobe.",
+              "correct": false,
+              "hint": "Pure radiology jargon without explanation — 'Infiltration im rechten Unterlappen' means nothing to most patients. Always translate findings into plain language first."
+            },
+            {
+              "german": "Die Ergebnisse sind nicht so gut.",
+              "pronunciation": "dee er-GAYp-nis-eh zind nikht zo goot",
+              "english": "The results are not so good.",
+              "correct": false,
+              "hint": "Too vague and potentially alarming without context. A patient hearing 'not so good' may fear cancer or something much worse. Give the actual diagnosis first."
+            }
+          ],
+          "correctReaction": {
+            "speaker": "Frau Gruber",
+            "speakerEmoji": "👵",
+            "german": "Lungenentzündung... das klingt schlimm. Ist das gefährlich?",
+            "pronunciation": "LOONG-en-ent-TSUEN-doong... das klingt shlim. ist das geh-FAIR-likh",
+            "english": "Pneumonia... that sounds bad. Is it dangerous?"
+          },
+          "wrongReaction": {
+            "speaker": "Frau Gruber",
+            "speakerEmoji": "👵",
+            "german": "Infil... was? Ich verstehe nicht. Habe ich Krebs?",
+            "pronunciation": "in-fil... vas? ikh fer-SHTAY-eh nikht. HAH-beh ikh kraips",
+            "english": "Infil... what? I don't understand. Do I have cancer?"
+          },
+          "vocab": [
+            { "german": "die Lungenentzündung", "pronunciation": "dee LOONG-en-ent-TSUEN-doong", "english": "pneumonia (literally: lung inflammation)" },
+            { "german": "entzündet", "pronunciation": "ent-TSUEN-det", "english": "inflamed" },
+            { "german": "infiziert", "pronunciation": "in-fee-TSEERT", "english": "infected", "cognate": "infected" },
+            { "german": "das Fieber", "pronunciation": "das FEE-ber", "english": "fever", "cognate": "fever" }
+          ],
+          "grammarTip": "Start diagnosis explanations with 'Ich glaube, Sie haben...' or 'Wir haben festgestellt, dass...' — softer than the abrupt 'Sie haben eine Lungenentzündung.' The Konjunktiv I 'ich glaube' (I believe) signals that this is a clinical judgement, not a final verdict — appropriate language for when results are not 100% confirmed. In the Fachsprachprüfung this phrasing is rewarded."
+        },
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Es kann gefährlich werden, wenn man es nicht behandelt — aber mit den richtigen Antibiotika werden die meisten Patienten wieder ganz gesund. Sie sind in guten Händen, und wir behandeln Sie bereits. In ein paar Tagen sollte es Ihnen besser gehen.",
+          "pronunciation": "es kan geh-FAIR-likh VAIR-den, ven man es nikht beh-HAND-elt — AH-ber mit dayn RIKH-tigen an-tee-bee-OH-tee-kah VAIR-den dee MY-sten pah-TSYEN-ten VEE-der gants geh-ZOONT. zee zind in GOO-ten HEN-den, oont veer beh-HAND-eln zee beh-RAYTS. in ayn par TAH-gen ZOL-teh es EE-nen BES-er GAY-en",
+          "english": "It can become dangerous if left untreated — but with the right antibiotics most patients recover fully. You are in good hands, and we are already treating you. In a few days you should be feeling better."
+        }
+      ]
+    },
+    {
+      "id": "dx-002",
+      "title": "Consent Conversation",
+      "scene": "Surgical ward. Herr Fischer, 55, a carpenter, needs a laparoscopic cholecystectomy (gallbladder removal) tomorrow for symptomatic gallstones. You must conduct the formal Aufklärungsgespräch (informed consent conversation) — this is one of the most tested scenarios in the Fachsprachprüfung.",
+      "steps": [
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Herr Fischer, ich bin Ärztin Anvi und möchte Sie heute über die geplante Operation aufklären. Das ist Ihr Recht — vor jedem Eingriff müssen Sie genau wissen, was wir vorhaben. Haben Sie Zeit?",
+          "pronunciation": "hair FI-sher, ikh bin AIRTS-tin AHN-vee oont MERSH-teh zee HOY-teh UE-ber dee geh-PLAN-teh oh-peh-rah-TSYOHN OWF-klai-ren. das ist eer rekht — for YAY-dem EYN-grif MUE-sen zee geh-NOW VIS-en, vas veer FOR-hah-ben. HAH-ben zee tsayt",
+          "english": "Mr Fischer, I am Dr Anvi and would like to inform you today about the planned operation. That is your right — before every procedure you must know exactly what we intend to do. Do you have time?"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "Herr Fischer",
+          "speakerEmoji": "🔨",
+          "german": "Ja, bitte. Ich wollte ohnehin fragen, was genau gemacht wird.",
+          "pronunciation": "yah, BIT-eh. ikh VOL-teh OH-ne-hin FRAH-gen, vas geh-NOW geh-MAKHT vird",
+          "english": "Yes please. I was going to ask anyway what exactly will be done."
+        },
+        {
+          "type": "choice",
+          "prompt": "Explain the planned procedure in a way the patient understands",
+          "choices": [
+            {
+              "german": "Wir entfernen Ihre Gallenblase mit einer Schlüssellochtechnik — das bedeutet, wir machen nur kleine Schnitte im Bauch und benutzen eine Kamera. Sie nennen das 'laparoskopisch'.",
+              "pronunciation": "veer ent-FAIR-nen EE-reh GAL-en-blah-zeh mit EYE-ner SHLUESS-el-lokh-tekh-nik — das beh-DOY-tet, veer MAH-khen noor KLY-neh SHNI-teh im bowkh oont beh-NOOT-sen EYE-neh KAH-meh-rah. zee NAY-nen das lah-pah-ro-SKOH-pish",
+              "english": "We remove your gallbladder using a keyhole technique — that means we only make small cuts in the abdomen and use a camera. They call that 'laparoscopic'.",
+              "correct": true
+            },
+            {
+              "german": "Wir machen eine laparoskopische Cholezystektomie.",
+              "pronunciation": "veer MAH-khen EYE-neh lah-pah-ro-SKOH-pish-eh koh-leh-tsys-tek-toh-MEE",
+              "english": "We are performing a laparoscopic cholecystectomy.",
+              "correct": false,
+              "hint": "No plain-language explanation at all — a carpenter will not know what 'laparoscopic cholecystectomy' means. For valid informed consent, the patient must genuinely understand the procedure."
+            },
+            {
+              "german": "Es ist ein kleiner Eingriff. Machen Sie sich keine Sorgen.",
+              "pronunciation": "es ist ayn KLY-ner EYN-grif. MAH-khen zee zikh KY-neh ZOR-gen",
+              "english": "It is a small procedure. Do not worry.",
+              "correct": false,
+              "hint": "Dismissing concern without explanation is not valid informed consent — the patient has the legal right to know exactly what will happen. 'Keine Sorgen' without information is actually a consent failure."
+            }
+          ],
+          "correctReaction": {
+            "speaker": "Herr Fischer",
+            "speakerEmoji": "🔨",
+            "german": "Ach so — wie beim Knie? Das haben mein Kollege auch gehabt. Und was sind die Risiken?",
+            "pronunciation": "akh zo — vee baym k-NEE? das HAH-ben myn KOL-eh-geh owkh geh-HABT. oont vas zind dee REE-zee-ken",
+            "english": "Oh I see — like with the knee? My colleague had that too. And what are the risks?"
+          },
+          "wrongReaction": {
+            "speaker": "Herr Fischer",
+            "speakerEmoji": "🔨",
+            "german": "Cholez... ich verstehe das nicht. Können Sie das einfacher sagen?",
+            "pronunciation": "koh-lets... ikh fer-SHTAY-eh das nikht. KER-nen zee das EYN-fah-kher ZAH-gen",
+            "english": "Cholez... I don't understand that. Can you say that more simply?"
+          },
+          "vocab": [
+            { "german": "aufklären", "pronunciation": "OWF-klai-ren", "english": "to inform / to consent (medically)" },
+            { "german": "der Eingriff", "pronunciation": "dair EYN-grif", "english": "the procedure / operation" },
+            { "german": "die Gallenblase", "pronunciation": "dee GAL-en-blah-zeh", "english": "the gallbladder" },
+            { "german": "entfernen", "pronunciation": "ent-FAIR-nen", "english": "to remove" }
+          ],
+          "grammarTip": "The Aufklärungsgespräch (informed consent conversation) has a fixed structure in German hospitals: 1) Erklärung des Eingriffs (explanation of procedure), 2) Risiken und Komplikationen (risks), 3) Alternativen (alternatives), 4) Anästhesie (anaesthesia), 5) Fragen des Patienten (patient questions), 6) Unterschrift (signature). The Fachsprachprüfung may require you to lead this entire conversation — know the structure."
+        },
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Sehr gute Frage. Die Risiken sind gering, aber ich muss sie Ihnen nennen: Blutungen, Infektionen, und in sehr seltenen Fällen eine Verletzung der Gallenwege. Wir arbeiten sorgfältig, um das zu vermeiden.",
+          "pronunciation": "zair GOO-teh FRAH-geh. dee REE-zee-ken zind geh-RING, AH-ber ikh moos zee EE-nen NEN-en: BLOO-toong-en, in-fek-TSYOH-nen, oont in zair ZEL-ten-en FEL-en EYE-neh fer-LETS-oong dair GAL-en-veh-geh. veer AR-by-ten ZOR-geh-fel-tikh, oom das tsoo fer-MY-den",
+          "english": "Very good question. The risks are low, but I must tell you: bleeding, infections, and in very rare cases an injury to the bile ducts. We work carefully to avoid that."
+        }
+      ]
+    },
+    {
+      "id": "dx-003",
+      "title": "Discharge Instructions",
+      "scene": "Day 5, morning. Frau Gruber (from dx-001) has recovered well from her pneumonia. Her CRP has normalised, temperature has been stable for 48 hours. You are ready to discharge her. She is worried about managing at home and has several questions. Her daughter is also present.",
+      "steps": [
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Frau Gruber, ich habe gute Nachrichten: Ihre Blutwerte und das Fieber haben sich normalisiert. Sie können morgen nach Hause.",
+          "pronunciation": "frow GROO-ber, ikh HAH-beh GOO-teh NAHKH-rikh-ten: EE-reh BLOOT-vair-teh oont das FEE-ber HAH-ben zikh nor-mah-lee-ZEERT. zee KER-nen MOR-gen nahkh HOW-zeh",
+          "english": "Mrs Gruber, I have good news: your blood values and the fever have normalised. You can go home tomorrow."
+        },
+        {
+          "type": "dialogue",
+          "speaker": "Frau Gruber",
+          "speakerEmoji": "👵",
+          "german": "Oh, das ist schön! Aber... was muss ich zu Hause beachten?",
+          "pronunciation": "oh, das ist shern! AH-ber... vas moos ikh tsoo HOW-zeh beh-AKHH-ten",
+          "english": "Oh, that is nice! But... what do I need to be aware of at home?"
+        },
+        {
+          "type": "choice",
+          "prompt": "Give her the essential discharge instruction about follow-up care",
+          "choices": [
+            {
+              "german": "Bitte nehmen Sie die Antibiotika noch fünf Tage fertig. Und kommen Sie in einer Woche zu Ihrem Hausarzt zur Kontrolluntersuchung.",
+              "pronunciation": "BIT-eh NAY-men zee dee an-tee-bee-OH-tee-kah nokh fuenf TAH-geh FAIR-tikh. oont KOM-en zee in EYE-ner VOH-kheh tsoo EE-rem HOWS-artst tsoor kon-TROL-oon-ter-zoo-khoong",
+              "english": "Please finish the antibiotics for five more days. And come to your GP for a check-up in one week.",
+              "correct": true
+            },
+            {
+              "german": "Sie brauchen nichts weiter zu tun.",
+              "pronunciation": "zee BROW-khen nikhts VY-ter tsoo toon",
+              "english": "You do not need to do anything further.",
+              "correct": false,
+              "hint": "Incomplete and clinically unsafe — a patient with pneumonia always needs antibiotic completion at home and a follow-up to confirm resolution and rule out complications."
+            },
+            {
+              "german": "Kommen Sie wieder, wenn Sie sich schlecht fühlen.",
+              "pronunciation": "KOM-en zee VEE-der, ven zee zikh shlekht FUE-len",
+              "english": "Come back if you feel unwell.",
+              "correct": false,
+              "hint": "Vague and reactive — good discharge planning requires scheduled follow-up and specific warning signs, not a general 'come if unwell'. This does not meet German hospital discharge standards."
+            }
+          ],
+          "correctReaction": {
+            "speaker": "Frau Gruber",
+            "speakerEmoji": "👵",
+            "german": "Verstanden. Also noch fünf Tage die Tabletten, und dann zum Hausarzt in einer Woche.",
+            "pronunciation": "fer-SHTAN-den. AL-zo nokh fuenf TAH-geh dee tab-LET-ten, oont dan tsoom HOWS-artst in EYE-ner VOH-kheh",
+            "english": "Understood. So five more days of the tablets, and then to the GP in one week."
+          },
+          "wrongReaction": {
+            "speaker": "Frau Gruber's daughter",
+            "speakerEmoji": "👩",
+            "german": "Und die Antibiotika? Soll sie die weiter nehmen?",
+            "pronunciation": "oont dee an-tee-bee-OH-tee-kah? zol zee dee VY-ter NAY-men",
+            "english": "And the antibiotics? Should she continue taking them?"
+          },
+          "vocab": [
+            { "german": "die Kontrolluntersuchung", "pronunciation": "dee kon-TROL-oon-ter-zoo-khoong", "english": "follow-up examination / check-up" },
+            { "german": "der Hausarzt", "pronunciation": "dair HOWS-artst", "english": "GP / family doctor (literally: house doctor)" },
+            { "german": "fertig nehmen", "pronunciation": "FAIR-tikh NAY-men", "english": "to finish / complete (a course of medication)" },
+            { "german": "sich normalisieren", "pronunciation": "zikh nor-mah-lee-ZEER-en", "english": "to normalise", "cognate": "normalise" }
+          ],
+          "grammarTip": "German discharge instructions use the imperative softened with 'bitte': 'Bitte nehmen Sie...' (Please take...), 'Bitte kommen Sie...' (Please come...). Always end with Warnsymptome (warning signs): 'Wenn Sie wieder Fieber über 38°C bekommen, kommen Sie sofort in die Notaufnahme.' In the Fachsprachprüfung, structured discharge counselling with at least: medications + follow-up + warning signs scores maximum marks."
+        },
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Genau. Und noch etwas — wenn Sie wieder Fieber über 38 Grad bekommen, Atemnot haben, oder sich stark verschlechtern, dann kommen Sie bitte sofort in die Notaufnahme. Ansonsten: gute Besserung, Frau Gruber!",
+          "pronunciation": "geh-NOW. oont nokh ET-vas — ven zee VEE-der FEE-ber UE-ber akh-TSAYN GRAHD beh-KOM-en, AHT-em-note HAH-ben, oh-dair zikh shtark fer-SHLEKHM-tern, dan KOM-en zee BIT-eh zo-FORT in dee NOT-owf-nah-meh. AN-zon-shten: GOO-teh BES-eh-roong, frow GROO-ber",
+          "english": "Exactly. And one more thing — if you get fever above 38 degrees again, have difficulty breathing, or strongly deteriorate, then please come to the emergency department immediately. Otherwise: get well soon, Mrs Gruber!"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "Frau Gruber",
+          "speakerEmoji": "👵",
+          "german": "Vielen Dank, Frau Doktor. Sie haben sich so gut um mich gekümmert.",
+          "pronunciation": "FEE-len dank, frow DOK-tor. zee HAH-ben zikh zo goot oom mikh geh-KUM-ert",
+          "english": "Thank you very much, Doctor. You have taken such good care of me."
+        }
+      ]
+    }
+  ]
+}

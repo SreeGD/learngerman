@@ -1,0 +1,245 @@
+{
+  "id": "pain-and-body",
+  "slug": "02-pain-and-body",
+  "title": "Pain & Body",
+  "germanTitle": "Schmerz & Körper",
+  "emoji": "🩺",
+  "color": "#0891B2",
+  "phase": 1,
+  "lessons": [
+    {
+      "id": "pb-001",
+      "title": "Body Parts",
+      "scene": "Herr Yilmaz, 52, a construction worker from Stuttgart, is sitting in the emergency department. He was brought in after a fall from scaffolding. His German is good but he is in pain and uses short answers. You need to locate the injury precisely.",
+      "steps": [
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Herr Yilmaz, wo haben Sie Schmerzen? Können Sie mir zeigen, wo es wehtut?",
+          "pronunciation": "hair yil-MAZ, voh HAH-ben zee SHMAIR-tsen? KER-nen zee meer TSAY-gen, voh es VAY-toot",
+          "english": "Mr Yilmaz, where do you have pain? Can you show me where it hurts?"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "Herr Yilmaz",
+          "speakerEmoji": "👷",
+          "german": "Hier... der Rücken. Und das Bein — das linke.",
+          "pronunciation": "heer... dair RU-ken. oont das byne — das LIN-keh",
+          "english": "Here... the back. And the leg — the left one."
+        },
+        {
+          "type": "choice",
+          "prompt": "Confirm the location and ask if anything else hurts",
+          "choices": [
+            {
+              "german": "Also Rückenschmerzen und Schmerzen im linken Bein. Haben Sie noch irgendwo anders Schmerzen?",
+              "pronunciation": "AL-zo RU-ken-shmair-tsen oont SHMAIR-tsen im LIN-ken byne. HAH-ben zee nokh EER-gent-voh AN-ders SHMAIR-tsen",
+              "english": "So back pain and pain in the left leg. Do you have pain anywhere else?",
+              "correct": true
+            },
+            {
+              "german": "Der Rücken und das Bein — okay. Tut der Kopf weh?",
+              "pronunciation": "dair RU-ken oont das byne — OH-kay. toot dair kopf vay",
+              "english": "The back and the leg — okay. Does your head hurt?",
+              "correct": false,
+              "hint": "Jumping to a specific body part is leading. First confirm what the patient said, then ask open-endedly about other pain before narrowing down."
+            },
+            {
+              "german": "Nur der Rücken?",
+              "pronunciation": "noor dair RU-ken",
+              "english": "Only the back?",
+              "correct": false,
+              "hint": "You missed the leg — always repeat back everything the patient mentioned to show you were listening and to confirm accuracy."
+            }
+          ],
+          "correctReaction": {
+            "speaker": "Herr Yilmaz",
+            "speakerEmoji": "👷",
+            "german": "Ja, und hier — die Schulter. Aber das ist nicht so schlimm.",
+            "pronunciation": "yah, oont heer — dee SHOOL-ter. AH-ber das ist nikht zo shlim",
+            "english": "Yes, and here — the shoulder. But that's not so bad."
+          },
+          "wrongReaction": {
+            "speaker": "Herr Yilmaz",
+            "speakerEmoji": "👷",
+            "german": "Ich habe Ihnen doch gesagt — das Bein auch!",
+            "pronunciation": "ikh HAH-beh EE-nen dokh geh-ZAHKT — das byne owkh",
+            "english": "But I told you — the leg too!"
+          },
+          "vocab": [
+            { "german": "der Rücken", "pronunciation": "dair RU-ken", "english": "the back" },
+            { "german": "das Bein", "pronunciation": "das byne", "english": "the leg" },
+            { "german": "die Schulter", "pronunciation": "dee SHOOL-ter", "english": "the shoulder" },
+            { "german": "irgendwo anders", "pronunciation": "EER-gent-voh AN-ders", "english": "anywhere else" }
+          ],
+          "grammarTip": "German body parts have grammatical gender: der Rücken (m), das Bein (n), die Schulter (f). In clinical documentation you will write 'Schmerzen im linken Bein' (neuter dative: im = in dem). For the Fachsprachprüfung, knowing the article of key body parts scores points."
+        },
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Also: Rücken, linkes Bein, und die linke Schulter. Ich schaue mir das jetzt genauer an.",
+          "pronunciation": "AL-zo: RU-ken, LIN-kes byne, oont dee LIN-keh SHOOL-ter. ikh SHOW-eh meer das yetst geh-NOW-er an",
+          "english": "So: back, left leg, and left shoulder. I will now take a closer look at that."
+        }
+      ]
+    },
+    {
+      "id": "pb-002",
+      "title": "Describing Pain",
+      "scene": "Frau Berger, 61, a retired librarian, is in the cardiology outpatient clinic. She has been having chest pains for three days. You need to characterise the quality of her pain to narrow the differential diagnosis.",
+      "steps": [
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Frau Berger, können Sie mir beschreiben, wie die Brustschmerzen sich anfühlen? Ist es eher stechend, drückend, oder brennend?",
+          "pronunciation": "frow BAIR-ger, KER-nen zee meer beh-SHRY-ben, vee dee BROOST-shmair-tsen zikh AN-fue-len? ist es EH-rer SHETSH-end, DRUK-end, oh-dair BREN-end",
+          "english": "Mrs Berger, can you describe how the chest pain feels? Is it more stabbing, pressing, or burning?"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "Frau Berger",
+          "speakerEmoji": "👩",
+          "german": "Es ist so... drückend. Wie ein schweres Gewicht auf der Brust.",
+          "pronunciation": "es ist zo... DRUK-end. vee ayn SHVAY-res geh-VIKHT owf dair broost",
+          "english": "It is... pressing. Like a heavy weight on the chest."
+        },
+        {
+          "type": "choice",
+          "prompt": "The patient says the pain is 'drückend' (pressing). What is the most important follow-up question?",
+          "choices": [
+            {
+              "german": "Strahlt der Schmerz irgendwo hin — zum Beispiel in den Arm oder den Kiefer?",
+              "pronunciation": "shtralt dair shmairts EER-gent-voh hin — tsoom beh-SHPEEL in dayn arm OH-der dayn KEE-fer",
+              "english": "Does the pain radiate anywhere — for example into the arm or jaw?",
+              "correct": true
+            },
+            {
+              "german": "Haben Sie gegessen, bevor der Schmerz kam?",
+              "pronunciation": "HAH-ben zee geh-GES-en, beh-VOR dair shmairts kahm",
+              "english": "Did you eat before the pain came?",
+              "correct": false,
+              "hint": "Eating history matters for GI causes, but pressing chest pain with a 'weight' description is a classic cardiac red flag — ask about radiation first."
+            },
+            {
+              "german": "Nehmen Sie Ibuprofen?",
+              "pronunciation": "NAY-men zee ee-boo-PROH-fen",
+              "english": "Do you take ibuprofen?",
+              "correct": false,
+              "hint": "Medication history comes later. The immediate clinical priority with pressing chest pain is to rule out acute coronary syndrome — radiation is key."
+            }
+          ],
+          "correctReaction": {
+            "speaker": "Frau Berger",
+            "speakerEmoji": "👩",
+            "german": "Ja! Genau — es geht in den linken Arm. Das habe ich vergessen zu sagen.",
+            "pronunciation": "yah! geh-NOW — es gayt in dayn LIN-ken arm. das HAH-beh ikh fer-GES-en tsoo ZAH-gen",
+            "english": "Yes! Exactly — it goes into the left arm. I forgot to mention that."
+          },
+          "wrongReaction": {
+            "speaker": "Frau Berger",
+            "speakerEmoji": "👩",
+            "german": "Ich weiß nicht... ist das wichtig?",
+            "pronunciation": "ikh vice nikht... ist das VIKH-tikh",
+            "english": "I don't know... is that important?"
+          },
+          "vocab": [
+            { "german": "stechend", "pronunciation": "SHETSH-end", "english": "stabbing / piercing" },
+            { "german": "drückend", "pronunciation": "DRUK-end", "english": "pressing / squeezing" },
+            { "german": "brennend", "pronunciation": "BREN-end", "english": "burning" },
+            { "german": "ausstrahlen", "pronunciation": "OWS-shtrahl-en", "english": "to radiate (pain)" }
+          ],
+          "grammarTip": "German pain adjectives are used as predicates or as verbal adjectives: 'Der Schmerz ist stechend' (the pain is stabbing) or 'ein stechender Schmerz' (a stabbing pain). In the Fachsprachprüfung, knowing at least 5 pain qualities (stechend, dumpf, brennend, drückend, kolikartig) is essential."
+        },
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Das ist sehr wichtig, danke. Ich muss sofort ein EKG machen. Bleiben Sie bitte ruhig liegen.",
+          "pronunciation": "das ist zair VIKH-tikh, DAHN-keh. ikh moos zo-FORT ayn ay-kah-GAY MAH-khen. BLY-ben zee BIT-eh ROO-ig LEE-gen",
+          "english": "That is very important, thank you. I need to do an ECG immediately. Please remain lying calmly."
+        }
+      ]
+    },
+    {
+      "id": "pb-003",
+      "title": "The Pain Scale",
+      "scene": "Post-operative ward, 7 AM. Herr Wagner, 44, a maths teacher, had an appendectomy yesterday. You are doing morning rounds and need to formally assess his pain using the numeric rating scale (NRS) before adjusting his analgesics.",
+      "steps": [
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Guten Morgen, Herr Wagner. Wie haben Sie die Nacht verbracht?",
+          "pronunciation": "GOO-ten MOR-gen, hair VAHG-ner. vee HAH-ben zee dee nakht fer-BRAHKHT",
+          "english": "Good morning, Mr Wagner. How did you spend the night?"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "Herr Wagner",
+          "speakerEmoji": "🧑‍🏫",
+          "german": "Nicht so gut. Die Wunde tut weh.",
+          "pronunciation": "nikht zo goot. dee VOON-deh toot vay",
+          "english": "Not so well. The wound hurts."
+        },
+        {
+          "type": "choice",
+          "prompt": "Introduce the pain scale properly to assess his pain level",
+          "choices": [
+            {
+              "german": "Wie stark sind Ihre Schmerzen gerade? Auf einer Skala von 1 bis 10 — wobei 1 kaum Schmerzen bedeutet und 10 der schlimmste vorstellbare Schmerz ist.",
+              "pronunciation": "vee shtark zind EE-reh SHMAIR-tsen geh-RAH-deh? owf EYE-ner SKAH-lah fon ayns bis tsayn — voh-BAY ayns kowm SHMAIR-tsen beh-DOY-tet oont tsayn dair SHLIM-steh for-SHTEL-bah-reh shmairts ist",
+              "english": "How severe is your pain right now? On a scale from 1 to 10 — where 1 means almost no pain and 10 is the worst imaginable pain.",
+              "correct": true
+            },
+            {
+              "german": "Haben Sie viele Schmerzen?",
+              "pronunciation": "HAH-ben zee FEE-leh SHMAIR-tsen",
+              "english": "Do you have a lot of pain?",
+              "correct": false,
+              "hint": "A yes/no question gives no quantifiable data. The NRS requires a number for documentation and treatment decisions — always explain the scale."
+            },
+            {
+              "german": "Geben Sie mir eine Zahl.",
+              "pronunciation": "GAY-ben zee meer EYE-neh tsahl",
+              "english": "Give me a number.",
+              "correct": false,
+              "hint": "Too abrupt — patients may not know you mean the NRS. Always explain what the scale means before asking for a score."
+            }
+          ],
+          "correctReaction": {
+            "speaker": "Herr Wagner",
+            "speakerEmoji": "🧑‍🏫",
+            "german": "Ah, ich verstehe. Ich würde sagen... eine sieben. Besonders wenn ich mich bewege.",
+            "pronunciation": "ah, ikh fer-SHTAY-eh. ikh VUR-deh ZAH-gen... EYE-neh ZEE-ben. beh-ZON-ders ven ikh mikh beh-VAY-geh",
+            "english": "Ah, I understand. I would say... a seven. Especially when I move."
+          },
+          "wrongReaction": {
+            "speaker": "Herr Wagner",
+            "speakerEmoji": "🧑‍🏫",
+            "german": "Eine Zahl? Was meinen Sie damit?",
+            "pronunciation": "EYE-neh tsahl? vas MY-nen zee dah-MIT",
+            "english": "A number? What do you mean by that?"
+          },
+          "vocab": [
+            { "german": "die Skala", "pronunciation": "dee SKAH-lah", "english": "the scale", "cognate": "scale" },
+            { "german": "kaum", "pronunciation": "kowm", "english": "barely / almost no" },
+            { "german": "vorstellbar", "pronunciation": "for-SHTEL-bar", "english": "imaginable" },
+            { "german": "sich bewegen", "pronunciation": "zikh beh-VAY-gen", "english": "to move (oneself)" }
+          ],
+          "grammarTip": "The NRS is called 'Numerische Rating-Skala' (NRS) in German hospitals and is mandatory pain documentation. A score of 7 (as in rest pain post-op) generally triggers analgesic escalation according to the WHO pain ladder. Document as: 'NRS 7/10 bei Bewegung'."
+        },
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Eine sieben ist zu viel. Ich werde Ihre Schmerzmedikamente anpassen. In einer Stunde sollten die Schmerzen besser sein.",
+          "pronunciation": "EYE-neh ZEE-ben ist tsoo feel. ikh VAIRdeh EE-reh SHMAIRTS-meh-dee-kah-MEN-teh AN-pas-sen. in EYE-ner SHTOON-deh ZOL-ten dee SHMAIR-tsen BES-er zayn",
+          "english": "A seven is too much. I will adjust your pain medication. The pain should be better in an hour."
+        }
+      ]
+    }
+  ]
+}

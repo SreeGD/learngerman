@@ -1,0 +1,243 @@
+{
+  "id": "first-contact",
+  "slug": "01-first-contact",
+  "title": "First Contact",
+  "germanTitle": "Erster Kontakt",
+  "emoji": "👋",
+  "color": "#2563EB",
+  "phase": 1,
+  "lessons": [
+    {
+      "id": "fc-001",
+      "title": "Greeting & Introduction",
+      "scene": "Your first shift at Universitätsklinikum München. You knock on Room 4. Herr Müller, 67, a retired school teacher, looks up from his hospital bed where he is reading a newspaper.",
+      "steps": [
+        {
+          "type": "dialogue",
+          "speaker": "Herr Müller",
+          "speakerEmoji": "👴",
+          "german": "Ja, bitte?",
+          "pronunciation": "yah BIT-eh",
+          "english": "Yes, please? / Come in?"
+        },
+        {
+          "type": "choice",
+          "prompt": "Introduce yourself as a doctor and ask to come in",
+          "choices": [
+            {
+              "german": "Guten Tag, ich bin Doktor Anvi. Darf ich reinkommen?",
+              "pronunciation": "GOO-ten tahk, ikh bin DOK-tor AHN-vee. darf ikh RAIN-kom-en",
+              "english": "Good day, I am Dr. Anvi. May I come in?",
+              "correct": true
+            },
+            {
+              "german": "Hallo! Ich bin Anvi.",
+              "pronunciation": "HA-lo, ikh bin AHN-vee",
+              "english": "Hi! I'm Anvi.",
+              "correct": false,
+              "hint": "Too informal for a doctor-patient introduction — always use 'Guten Tag' and your professional title in a German clinical setting."
+            },
+            {
+              "german": "Was wollen Sie?",
+              "pronunciation": "vas VOL-en zee",
+              "english": "What do you want?",
+              "correct": false,
+              "hint": "This phrase sounds very rude — it is the patient who should be asked, not the doctor arriving at their room. Always greet first."
+            }
+          ],
+          "correctReaction": {
+            "speaker": "Herr Müller",
+            "speakerEmoji": "👴",
+            "german": "Natürlich, Frau Doktor. Kommen Sie rein.",
+            "pronunciation": "na-TEWR-likh, frow DOK-tor. KOM-en zee rain",
+            "english": "Of course, Doctor. Come in."
+          },
+          "wrongReaction": {
+            "speaker": "Herr Müller",
+            "speakerEmoji": "👴",
+            "german": "Äh... wer sind Sie eigentlich?",
+            "pronunciation": "eh... vair zind zee EYE-gent-likh",
+            "english": "Um... who are you exactly?"
+          },
+          "vocab": [
+            { "german": "Guten Tag", "pronunciation": "GOO-ten tahk", "english": "Good day / Hello" },
+            { "german": "Doktor", "pronunciation": "DOK-tor", "english": "Doctor", "cognate": "Doctor" },
+            { "german": "darf ich", "pronunciation": "darf ikh", "english": "may I" },
+            { "german": "reinkommen", "pronunciation": "RAIN-kom-en", "english": "to come in" }
+          ],
+          "grammarTip": "Always introduce yourself with your title: 'Ich bin Doktor [Name]' or 'Ich bin Ärztin [Name]' (female doctor). When patients address you, they say 'Frau Doktor' or 'Herr Doktor'. Using just your first name sounds unprofessional in German medical culture."
+        },
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Guten Tag, Herr Müller. Ich bin heute für Sie zuständig.",
+          "pronunciation": "GOO-ten tahk, hair MUL-er. ikh bin HOY-teh fuer zee tsoo-SHTEN-dikh",
+          "english": "Good day, Mr Müller. I am responsible for you today."
+        },
+        {
+          "type": "dialogue",
+          "speaker": "Herr Müller",
+          "speakerEmoji": "👴",
+          "german": "Schön, dass Sie da sind. Ich warte schon eine Weile.",
+          "pronunciation": "shern, das zee dah zind. ikh VAR-teh shon EYE-neh VY-leh",
+          "english": "Good that you're here. I've been waiting for a while."
+        }
+      ]
+    },
+    {
+      "id": "fc-002",
+      "title": "The Formal Sie",
+      "scene": "Frau Schmidt, 35, a yoga instructor admitted for kidney stones, waves you over cheerfully. She says she prefers first names and asks if you can use 'du' with each other.",
+      "steps": [
+        {
+          "type": "dialogue",
+          "speaker": "Frau Schmidt",
+          "speakerEmoji": "🧘‍♀️",
+          "german": "Sagen Sie doch einfach 'Lena' zu mir. Wir können auch 'du' sagen, oder?",
+          "pronunciation": "ZAH-gen zee dokh EYN-fakh LAY-nah tsoo meer. veer KER-nen owkh doo ZAH-gen, oh-dair",
+          "english": "Just call me 'Lena'. We can use 'du' with each other, can't we?"
+        },
+        {
+          "type": "choice",
+          "prompt": "Politely decline and explain why you use the formal 'Sie'",
+          "choices": [
+            {
+              "german": "Das ist nett von Ihnen, Frau Schmidt, aber ich möchte beim 'Sie' bleiben. Das ist professioneller für uns beide.",
+              "pronunciation": "das ist net fon EE-nen, frow shmit, AH-ber ikh MERSH-teh baym zee BLY-ben. das ist pro-fes-yo-NEL-er fuer oons BYE-deh",
+              "english": "That is kind of you, Mrs Schmidt, but I would prefer to use 'Sie'. It is more professional for both of us.",
+              "correct": true
+            },
+            {
+              "german": "Okay, Lena! Ich bin die Anvi.",
+              "pronunciation": "OH-kay LAY-nah, ikh bin dee AHN-vee",
+              "english": "Okay, Lena! I'm Anvi.",
+              "correct": false,
+              "hint": "Even if a patient offers 'du', it is professionally safer in German hospitals to keep the formal relationship — especially during the Fachsprachprüfung."
+            },
+            {
+              "german": "Nein, das machen wir nicht.",
+              "pronunciation": "nyne, das MAH-khen veer nikht",
+              "english": "No, we won't do that.",
+              "correct": false,
+              "hint": "Technically correct but too blunt. German doctor-patient communication expects politeness — acknowledge the offer before declining."
+            }
+          ],
+          "correctReaction": {
+            "speaker": "Frau Schmidt",
+            "speakerEmoji": "🧘‍♀️",
+            "german": "Verstehe ich. Dann natürlich, Frau Doktor.",
+            "pronunciation": "fer-SHTAY-eh ikh. dan na-TEWR-likh, frow DOK-tor",
+            "english": "I understand. Then of course, Doctor."
+          },
+          "wrongReaction": {
+            "speaker": "Frau Schmidt",
+            "speakerEmoji": "🧘‍♀️",
+            "german": "Oh... okay. Das war ein bisschen seltsam.",
+            "pronunciation": "oh... OH-kay. das var ayn BIS-khen ZELT-zahm",
+            "english": "Oh... okay. That was a little strange."
+          },
+          "vocab": [
+            { "german": "beim Sie bleiben", "pronunciation": "baym zee BLY-ben", "english": "to keep using the formal 'Sie'" },
+            { "german": "professionell", "pronunciation": "pro-fes-yo-NEL", "english": "professional", "cognate": "professional" },
+            { "german": "nett", "pronunciation": "net", "english": "kind / nice" }
+          ],
+          "grammarTip": "German has two words for 'you': 'Sie' (formal, always capitalised) and 'du' (informal). In hospitals, always use 'Sie' with patients unless they are a child under ~14. Switching to 'du' mid-conversation can undermine professional authority."
+        },
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Wie fühlen Sie sich heute, Frau Schmidt?",
+          "pronunciation": "vee FUE-len zee zikh HOY-teh, frow shmit",
+          "english": "How are you feeling today, Mrs Schmidt?"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "Frau Schmidt",
+          "speakerEmoji": "🧘‍♀️",
+          "german": "Besser als gestern, danke. Die Schmerzen sind etwas weniger geworden.",
+          "pronunciation": "BES-er als GES-tern, DAHN-keh. dee SHMAIR-tsen zind ET-vas VAY-nee-ger geh-VOR-den",
+          "english": "Better than yesterday, thank you. The pain has become somewhat less."
+        }
+      ]
+    },
+    {
+      "id": "fc-003",
+      "title": "What Brings You Here?",
+      "scene": "You are seeing Herr Özdemir, 48, a restaurant owner, in the outpatient clinic. He has come in for the first time. Your job is to open the consultation and find out his chief complaint.",
+      "steps": [
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Guten Morgen, Herr Özdemir. Nehmen Sie bitte Platz.",
+          "pronunciation": "GOO-ten MOR-gen, hair ERTZ-deh-meer. NAY-men zee BIT-eh plats",
+          "english": "Good morning, Mr Özdemir. Please have a seat."
+        },
+        {
+          "type": "dialogue",
+          "speaker": "Herr Özdemir",
+          "speakerEmoji": "👨‍🍳",
+          "german": "Danke, Frau Doktor.",
+          "pronunciation": "DAHN-keh, frow DOK-tor",
+          "english": "Thank you, Doctor."
+        },
+        {
+          "type": "choice",
+          "prompt": "Open the consultation and ask what brings him in today",
+          "choices": [
+            {
+              "german": "Was führt Sie heute zu mir? Bitte erzählen Sie mir alles.",
+              "pronunciation": "vas fuert zee HOY-teh tsoo meer? BIT-eh air-TSAY-len zee meer AL-es",
+              "english": "What brings you to me today? Please tell me everything.",
+              "correct": true
+            },
+            {
+              "german": "Haben Sie Schmerzen im Bauch?",
+              "pronunciation": "HAH-ben zee SHMAIR-tsen im bowkh",
+              "english": "Do you have stomach pain?",
+              "correct": false,
+              "hint": "Jumping to a specific symptom before hearing the patient's story is leading — start with an open question to let the patient set the agenda."
+            },
+            {
+              "german": "Warum sind Sie hier?",
+              "pronunciation": "VAH-room zind zee heer",
+              "english": "Why are you here?",
+              "correct": false,
+              "hint": "Grammatically correct but sounds blunt and unwelcoming. 'Was führt Sie zu mir?' is the warm, professional standard."
+            }
+          ],
+          "correctReaction": {
+            "speaker": "Herr Özdemir",
+            "speakerEmoji": "👨‍🍳",
+            "german": "Ja, also... ich habe seit zwei Wochen Schmerzen hier oben, in der Brust. Besonders nachts.",
+            "pronunciation": "yah, AL-zo... ikh HAH-beh zayt tsvay VOH-khen SHMAIR-tsen heer OH-ben, in dair broost. beh-ZON-ders nakhts",
+            "english": "Yes, well... I've had pain here up top, in my chest, for two weeks. Especially at night."
+          },
+          "wrongReaction": {
+            "speaker": "Herr Özdemir",
+            "speakerEmoji": "👨‍🍳",
+            "german": "Nein, eigentlich habe ich Schmerzen in der Brust... aber Sie haben mich nicht gefragt.",
+            "pronunciation": "nyne, EYE-gent-likh HAH-beh ikh SHMAIR-tsen in dair broost... AH-ber zee HAH-ben mikh nikht geh-FRAHKT",
+            "english": "No, actually I have chest pain... but you didn't ask me."
+          },
+          "vocab": [
+            { "german": "führt", "pronunciation": "fuert", "english": "leads / brings" },
+            { "german": "erzählen", "pronunciation": "air-TSAY-len", "english": "to tell / to describe" },
+            { "german": "alles", "pronunciation": "AL-es", "english": "everything" }
+          ],
+          "grammarTip": "'Was führt Sie zu mir?' is the golden opening question in a German consultation — open, polite, and patient-centred. Then listen without interrupting for at least 60 seconds. Studies show German doctors interrupt on average after 18 seconds — don't be that doctor."
+        },
+        {
+          "type": "dialogue",
+          "speaker": "You",
+          "speakerEmoji": "👩‍⚕️",
+          "german": "Ich verstehe. Seit zwei Wochen Brustschmerzen, besonders nachts. Können Sie mir die Schmerzen genauer beschreiben?",
+          "pronunciation": "ikh fer-SHTAY-eh. zayt tsvay VOH-khen BROOST-shmair-tsen, beh-ZON-ders nakhts. KER-nen zee meer dee SHMAIR-tsen geh-NOW-er beh-SHRY-ben",
+          "english": "I understand. Chest pain for two weeks, especially at night. Can you describe the pain to me more precisely?"
+        }
+      ]
+    }
+  ]
+}
